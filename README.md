@@ -44,6 +44,10 @@ Priserne er Microsofts listepriser for global behandling: 0,40 USD pr. million t
 
 En lille React-side (`web/`): dansk tekst og fakta ind, fire oversættelser ud med et grønt eller rødt mærke pr. faktum, og citatet markeret i teksten. Tekster, der ikke holder, lander i en godkendelseskø med knapperne Godkend og Afvis. Kaldet til modellen sker på serveren (`src/behandl.ts`), så nøglen aldrig kommer i browseren; den lokale server og Azure Functions (`api/`) bruger den samme behandler. Køen gemmes i browseren, hvilket er nok til en demo; i drift hører den hjemme i en database.
 
+## Claude Code og Azure MCP
+
+`.mcp.json` giver Claude Code adgang til Foundry gennem Microsofts Azure MCP Server: kun Foundry-værktøjerne (`--namespace foundryextensions`) og kun læsning (`--read-only`). Den logger ind med Azure CLI (`az login`). Fra Claude Code i denne mappe kan man fx bede om at liste deployments på ressourcen eller sende en tekst gennem deploymentet `tekster`. Afprøvet 8/12 2026 med Azure MCP Server 3.0.2: værktøjet `foundryextensions_openai_models-list` fandt `tekster` (gpt-4.1-mini).
+
 ## Kør
 
 ```

@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "azure-foundry": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@azure/mcp@latest",
+        "server",
+        "start",
+        "--namespace",
+        "foundryextensions",
+        "--mode",
+        "all",
+        "--read-only"
+      ]
+    }
+  }
+}
