@@ -20,7 +20,7 @@ export async function oversaet(tekst: string, sprog: Sprog, forbrug: Forbrug): P
       { role: "user", content: tekst },
     ],
   });
-  tilfoej(forbrug, svar.usage);
+  tilfoej(forbrug, svar);
   const ud = svar.choices[0]?.message?.content?.trim();
   if (!ud) throw new Error(`Tomt svar ved oversættelse til ${SPROG[sprog]}`);
   return ud;

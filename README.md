@@ -37,6 +37,10 @@ Priserne er Microsofts listepriser for global behandling: 0,40 USD pr. million t
 - Kaldene behandles globalt. I drift ville jeg bruge DataZone, så de bliver i EU (cirka 10 % dyrere: 0,44 og 1,76 USD).
 - Tjekket ser kun efter de fakta, det får. En oversættelse, der tilføjer noget forkert, bliver ikke fanget.
 
+## Siden
+
+En lille React-side (`web/`): dansk tekst og fakta ind, fire oversættelser ud med et grønt eller rødt mærke pr. faktum, og citatet markeret i teksten. Tekster, der ikke holder, lander i en godkendelseskø med knapperne Godkend og Afvis. Kaldet til modellen sker på serveren (`src/behandl.ts`), så nøglen aldrig kommer i browseren; den lokale server og Azure Functions (`api/`) bruger den samme behandler. Køen gemmes i browseren, hvilket er nok til en demo; i drift hører den hjemme i en database.
+
 ## Kør
 
 ```
@@ -46,6 +50,9 @@ npm run test:vaern        # værnene, uden Azure
 npm run ping              # virker forbindelsen?
 npm run test:tjek         # fanger tjekket kendte fejl?
 npm run test:tekster      # hele vejen for 20 tekster
+
+npm run dev:api           # API på localhost:7071
+npm run dev:web           # siden på localhost:5173
 ```
 
 Resultaterne gemmes i `resultater/`.

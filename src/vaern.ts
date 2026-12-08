@@ -6,6 +6,9 @@ export function talStaarI(tal: string, tekst: string): boolean {
   return new RegExp(`(?<![\\d.])${t}(?![\\d]|\\.\\d)`).test(tekst.replace(/(\d),(\d)/g, "$1.$2"));
 }
 
+// Tallene i et faktum, som brugeren har skrevet: "40 × 25 cm" → ["40", "25"], "3,5 dl" → ["3,5"].
+export const talI = (s: string): string[] => s.match(/\d+(?:[.,]\d+)?/g) ?? [];
+
 // Modellen ødelægger af og til specialtegn i sit citat: "é" kan komme som NUL + "e9". Det repareres her.
 export const repareret = (s: string) =>
   s.replace(/\u0000([0-9a-fA-F]{2})/g, (_, hex: string) => String.fromCharCode(parseInt(hex, 16))).normalize("NFC");

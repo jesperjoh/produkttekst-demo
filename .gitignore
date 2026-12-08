@@ -1,2 +1,5 @@
 node_modules/
 .env
+dist/
+api/dist/
+api/node_modules/

@@ -9,14 +9,24 @@
     "test:tekster": "tsx --env-file=.env src/koer-test.ts",
     "test:tjek": "tsx --env-file=.env src/koer-tjek-test.ts",
     "test:vaern": "tsx src/vaern.test.ts",
-    "typecheck": "tsc"
+    "dev:api": "tsx --env-file=.env scripts/dev-api.ts",
+    "dev:web": "vite --config web/vite.config.ts",
+    "build:web": "vite build --config web/vite.config.ts",
+    "typecheck": "tsc && tsc -p web"
   },
   "dependencies": {
-    "openai": "^7.71.0"
+    "openai": "^7.71.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "esbuild": "^0.28.2",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
   }
 }

@@ -55,7 +55,7 @@ export async function tjek(oversaettelse: string, fakta: Fakta[], forbrug: Forbr
     ],
     response_format: { type: "json_schema", json_schema: { name: "faktatjek", strict: true, schema: skema } },
   });
-  tilfoej(forbrug, svar.usage);
+  tilfoej(forbrug, svar);
 
   const raa = JSON.parse(svar.choices[0]?.message?.content ?? "{}") as {
     fakta?: { id: string; fundet: boolean; citat: string; grund: string }[];
