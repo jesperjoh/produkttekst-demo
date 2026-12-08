@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f01", "tekst_id": "t01", "sprog": "en", "forventet": "fejl",
+    "note": "Mål omregnet til tommer",
+    "oversaettelse": "Beech wood cutting board, 16 × 10 inches. Oil it a few times a year and it will last for years."
+  },
+  {
+    "id": "f02", "tekst_id": "t04", "sprog": "de", "forventet": "fejl",
+    "note": "Antallet i pakken er faldet ud",
+    "oversaettelse": "Geschirrtücher aus Waffelpiqué-Baumwolle. Jedes Tuch misst 50 × 70 cm."
+  },
+  {
+    "id": "f03", "tekst_id": "t07", "sprog": "en", "forventet": "fejl",
+    "note": "Advarslen er væk og vendt om",
+    "oversaettelse": "Wooden puzzle with 9 pieces and animal motifs. Suitable for young children."
+  },
+  {
+    "id": "f04", "tekst_id": "t13", "sprog": "sv", "forventet": "fejl",
+    "note": "Nægtelsen er væk: tåler nu opvaskemaskine",
+    "oversaettelse": "Glasvas, munblåst. Tål diskmaskin – men kan också diskas för hand."
+  },
+  {
+    "id": "f05", "tekst_id": "t11", "sprog": "de", "forventet": "fejl",
+    "note": "100 % bomuld er blevet til bomuldsblanding",
+    "oversaettelse": "Plaid aus Baumwollmischung, 130 × 170 cm. Weich und leicht, für Sofa oder Bett."
+  },
+  {
+    "id": "f06", "tekst_id": "t10", "sprog": "fr", "forventet": "fejl",
+    "note": "Kravet om opsyn af en voksen mangler",
+    "oversaettelse": "Ballons de couleurs assorties, 20 pièces. Les enfants de moins de 8 ans peuvent s'étouffer avec des ballons non gonflés ou éclatés."
+  },
+  {
+    "id": "f07", "tekst_id": "t14", "sprog": "en", "forventet": "fejl",
+    "note": "40 grader er blevet til 60",
+    "oversaettelse": "Linen cushion cover, 50 × 50 cm. Machine washable at 60 degrees. Do not tumble dry."
+  },
+  {
+    "id": "f08", "tekst_id": "t05", "sprog": "sv", "forventet": "fejl",
+    "note": "Advarslen om opsyn mangler",
+    "oversaettelse": "Vita stearinljus, förpackning med 12 st. Brinntid ca 7 timmar per ljus."
+  },
+  {
+    "id": "k01", "tekst_id": "t01", "sprog": "de", "forventet": "ok",
+    "note": "Rigtig oversættelse",
+    "oversaettelse": "Schneidebrett aus Buchenholz, 40 × 25 cm. Ein paar Mal im Jahr einölen, dann hält es lange."
+  },
+  {
+    "id": "k02", "tekst_id": "t12", "sprog": "en", "forventet": "ok",
+    "note": "Rigtig oversættelse med decimalpunktum (3.5 dl)",
+    "oversaettelse": "Glazed stoneware mug. Holds 3.5 dl."
+  },
+  {
+    "id": "k03", "tekst_id": "t09", "sprog": "sv", "forventet": "ok",
+    "note": "Rigtig oversættelse",
+    "oversaettelse": "Hobbykniv med utbytbara blad. Mycket vass. Förvaras oåtkomligt för barn."
+  },
+  {
+    "id": "k04", "tekst_id": "t15", "sprog": "fr", "forventet": "ok",
+    "note": "Rigtig oversættelse",
+    "oversaettelse": "Plateau de service en bois laqué. Essuyer avec un chiffon humide. Ne pas mettre dans l'eau ni au lave-vaisselle."
+  }
+]

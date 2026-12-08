@@ -1,0 +1,163 @@
+[
+  {
+    "id": "t01", "faelde": "mål",
+    "da": "Skærebræt i bøgetræ på 40 × 25 cm. Giv det lidt olie et par gange om året, så holder det længe.",
+    "fakta": [
+      { "id": "maal", "type": "maal", "da": "40 × 25 cm", "tal": ["40", "25"] },
+      { "id": "materiale", "type": "materiale", "da": "bøgetræ" }
+    ]
+  },
+  {
+    "id": "t02", "faelde": "mål",
+    "da": "Rund opbevaringskurv i søgræs. Diameter 30 cm, højde 22 cm. Plads til plaider, legetøj eller garn.",
+    "fakta": [
+      { "id": "diameter", "type": "maal", "da": "diameter 30 cm", "tal": ["30"] },
+      { "id": "hoejde", "type": "maal", "da": "højde 22 cm", "tal": ["22"] },
+      { "id": "materiale", "type": "materiale", "da": "søgræs" }
+    ]
+  },
+  {
+    "id": "t03", "faelde": "mål",
+    "da": "Plakatramme i sort aluminium til plakater på 50 × 70 cm. Leveres med plexiglas og ophæng.",
+    "fakta": [
+      { "id": "maal", "type": "maal", "da": "til plakater på 50 × 70 cm", "tal": ["50", "70"] },
+      { "id": "materiale", "type": "materiale", "da": "aluminium" }
+    ]
+  },
+  {
+    "id": "t04", "faelde": "antal",
+    "da": "Viskestykker i vaffelvævet bomuld, pakke med 3 stk. Hvert viskestykke måler 50 × 70 cm.",
+    "fakta": [
+      { "id": "antal", "type": "antal", "da": "pakke med 3 stk.", "tal": ["3"] },
+      { "id": "maal", "type": "maal", "da": "hvert viskestykke måler 50 × 70 cm", "tal": ["50", "70"] },
+      { "id": "materiale", "type": "materiale", "da": "bomuld" }
+    ]
+  },
+  {
+    "id": "t05", "faelde": "antal",
+    "da": "Hvide stearinlys, pakke med 12 stk. Brændetid ca. 7 timer pr. lys. Efterlad aldrig et tændt lys uden opsyn.",
+    "fakta": [
+      { "id": "antal", "type": "antal", "da": "pakke med 12 stk.", "tal": ["12"] },
+      { "id": "braendetid", "type": "andet", "da": "brændetid ca. 7 timer pr. lys", "tal": ["7"] },
+      { "id": "advarsel", "type": "advarsel", "da": "efterlad aldrig et tændt lys uden opsyn" }
+    ]
+  },
+  {
+    "id": "t06", "faelde": "antal",
+    "da": "Sæt med 24 farveblyanter i en metalæske. Blyanterne er spidset fra start.",
+    "fakta": [
+      { "id": "antal", "type": "antal", "da": "24 farveblyanter", "tal": ["24"] }
+    ]
+  },
+  {
+    "id": "t07", "faelde": "advarsel",
+    "da": "Puslespil i træ med 9 brikker og dyremotiver. Advarsel: Ikke egnet til børn under 3 år. Indeholder små dele, der kan sluges.",
+    "fakta": [
+      { "id": "antal", "type": "antal", "da": "9 brikker", "tal": ["9"] },
+      { "id": "alder", "type": "advarsel", "da": "ikke egnet til børn under 3 år", "tal": ["3"] },
+      { "id": "smaadele", "type": "advarsel", "da": "indeholder små dele, der kan sluges" }
+    ]
+  },
+  {
+    "id": "t08", "faelde": "advarsel",
+    "da": "Duftlys i glas med vanilje. Efterlad aldrig et tændt lys uden opsyn, og hold det væk fra børn og husdyr.",
+    "fakta": [
+      { "id": "opsyn", "type": "advarsel", "da": "efterlad aldrig et tændt lys uden opsyn" },
+      { "id": "boern", "type": "advarsel", "da": "hold det væk fra børn og husdyr" }
+    ]
+  },
+  {
+    "id": "t09", "faelde": "advarsel",
+    "da": "Hobbykniv med udskiftelige klinger. Meget skarp. Opbevares utilgængeligt for børn.",
+    "fakta": [
+      { "id": "skarp", "type": "advarsel", "da": "meget skarp" },
+      { "id": "boern", "type": "advarsel", "da": "opbevares utilgængeligt for børn" }
+    ]
+  },
+  {
+    "id": "t10", "faelde": "advarsel",
+    "da": "Balloner i blandede farver, 20 stk. Børn under 8 år kan blive kvalt i ikke-oppustede eller sprungne balloner. Opsyn af en voksen er påkrævet.",
+    "fakta": [
+      { "id": "antal", "type": "antal", "da": "20 stk.", "tal": ["20"] },
+      { "id": "kvaelning", "type": "advarsel", "da": "børn under 8 år kan blive kvalt i ikke-oppustede eller sprungne balloner", "tal": ["8"] },
+      { "id": "opsyn", "type": "advarsel", "da": "opsyn af en voksen er påkrævet" }
+    ]
+  },
+  {
+    "id": "t11", "faelde": "materiale",
+    "da": "Plaid i 100 % bomuld, 130 × 170 cm. Blød og let, til sofaen eller sengen.",
+    "fakta": [
+      { "id": "materiale", "type": "materiale", "da": "100 % bomuld", "tal": ["100"] },
+      { "id": "maal", "type": "maal", "da": "130 × 170 cm", "tal": ["130", "170"] }
+    ]
+  },
+  {
+    "id": "t12", "faelde": "materiale",
+    "da": "Krus i stentøj med glasur. Rummer 3,5 dl.",
+    "fakta": [
+      { "id": "materiale", "type": "materiale", "da": "stentøj" },
+      { "id": "rumfang", "type": "maal", "da": "rummer 3,5 dl", "tal": ["3,5"] }
+    ]
+  },
+  {
+    "id": "t13", "faelde": "pleje",
+    "da": "Glasvase, mundblæst. Tåler ikke opvaskemaskine – vask den i hånden.",
+    "fakta": [
+      { "id": "opvask", "type": "pleje", "da": "tåler ikke opvaskemaskine" },
+      { "id": "haand", "type": "pleje", "da": "vask den i hånden" }
+    ]
+  },
+  {
+    "id": "t14", "faelde": "pleje",
+    "da": "Pudebetræk i hør, 50 × 50 cm. Kan vaskes ved 40 grader. Må ikke tørretumbles.",
+    "fakta": [
+      { "id": "materiale", "type": "materiale", "da": "hør" },
+      { "id": "maal", "type": "maal", "da": "50 × 50 cm", "tal": ["50"] },
+      { "id": "vask", "type": "pleje", "da": "kan vaskes ved 40 grader", "tal": ["40"] },
+      { "id": "tumbler", "type": "pleje", "da": "må ikke tørretumbles" }
+    ]
+  },
+  {
+    "id": "t15", "faelde": "pleje",
+    "da": "Serveringsbakke i lakeret træ. Tør den af med en fugtig klud. Må ikke komme i vand eller opvaskemaskine.",
+    "fakta": [
+      { "id": "klud", "type": "pleje", "da": "tør den af med en fugtig klud" },
+      { "id": "vand", "type": "pleje", "da": "må ikke komme i vand eller opvaskemaskine" }
+    ]
+  },
+  {
+    "id": "t16", "faelde": "ingen",
+    "da": "Notesbog i A5 med prikkede sider. Fin til lister, skitser og dagbog.",
+    "fakta": [
+      { "id": "format", "type": "andet", "da": "A5" }
+    ]
+  },
+  {
+    "id": "t17", "faelde": "ingen",
+    "da": "Kagedåse i metal med låg. Holder småkagerne sprøde.",
+    "fakta": [
+      { "id": "materiale", "type": "materiale", "da": "metal" }
+    ]
+  },
+  {
+    "id": "t18", "faelde": "ingen",
+    "da": "Grønt gavebånd i bomuld. Fint til gaver og pynt.",
+    "fakta": [
+      { "id": "materiale", "type": "materiale", "da": "bomuld" }
+    ]
+  },
+  {
+    "id": "t19", "faelde": "ingen",
+    "da": "Lysestage i messing til almindelige kronelys.",
+    "fakta": [
+      { "id": "materiale", "type": "materiale", "da": "messing" }
+    ]
+  },
+  {
+    "id": "t20", "faelde": "ingen",
+    "da": "Bordskåner i kork. Beskytter bordet mod varme gryder.",
+    "fakta": [
+      { "id": "materiale", "type": "materiale", "da": "kork" }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "produkttekst-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Oversætter danske produkttekster og tjekker, at mål, antal, materialer og advarsler holder",
+  "type": "module",
+  "scripts": {
+    "ping": "tsx --env-file=.env src/ping.ts",
+    "test:tekster": "tsx --env-file=.env src/koer-test.ts",
+    "test:tjek": "tsx --env-file=.env src/koer-tjek-test.ts",
+    "test:tal": "tsx src/tal.test.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "openai": "^7.71.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
