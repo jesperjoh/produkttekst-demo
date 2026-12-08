@@ -12,18 +12,18 @@ const resultater = [];
 
 for (const t of tekster) {
   const t0 = Date.now();
-  const versioner = await Promise.all(
-    (Object.keys(SPROG) as Sprog[]).map(async (sprog) => {
-      try {
-        const tekst = await oversaet(t.da, sprog, forbrug);
-        const domme = await tjek(tekst, t.fakta, forbrug);
-        return { sprog, tekst, domme, fejl: null as string | null };
-      } catch (e) {
-        // En fejl må aldrig ende som "klar": den sender teksten i køen.
-        return { sprog, tekst: "", domme: [] as FaktaDom[], fejl: String(e) };
-      }
-    }),
-  );
+  // Sprogene køres efter hinanden: parallelt ramte prøveabonnementets loft over kald pr. minut (429).
+  const versioner: { sprog: Sprog; tekst: string; domme: FaktaDom[]; fejl: string | null }[] = [];
+  for (const sprog of Object.keys(SPROG) as Sprog[]) {
+    try {
+      const tekst = await oversaet(t.da, sprog, forbrug);
+      const domme = await tjek(tekst, t.fakta, forbrug);
+      versioner.push({ sprog, tekst, domme, fejl: null });
+    } catch (e) {
+      // En fejl må aldrig ende som "klar": den sender teksten i køen.
+      versioner.push({ sprog, tekst: "", domme: [], fejl: String(e) });
+    }
+  }
   const stop = versioner.flatMap((v) =>
     v.fejl ? [`${v.sprog}: ${v.fejl}`] : v.domme.filter((d) => !d.ok).map((d) => `${v.sprog} ${d.id}: ${d.grund}`),
   );

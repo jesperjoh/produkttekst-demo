@@ -1,0 +1,1730 @@
+{
+  "opsummering": {
+    "koert": "2026-12-08T11:14:38.649Z",
+    "deployment": "tekster",
+    "tekster": 20,
+    "klar": 16,
+    "koe": 4,
+    "sekunder_i_alt": 126.044,
+    "forbrug": {
+      "kald": 155,
+      "input": 37934,
+      "output": 9116
+    },
+    "pris_usd": null,
+    "kr_pr_tekst": null
+  },
+  "resultater": [
+    {
+      "id": "t01",
+      "faelde": "mål",
+      "status": "klar",
+      "sekunder": 3.087,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Cutting board in beech wood measuring 40 × 25 cm. Apply some oil a couple of times a year to keep it lasting long.",
+          "domme": [
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "measuring 40 \u0000\u0000 25 cm",
+              "grund": "Størrelsen 40 × 25 cm er nævnt med samme enheder."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "in beech wood",
+              "grund": "Materialet bøgetræ er korrekt oversat til beech wood."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Schneidebrett aus Buchenholz, 40 × 25 cm. Ölen Sie es ein paar Mal im Jahr, so bleibt es lange haltbar.",
+          "domme": [
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "40 × 25 cm.",
+              "grund": "Målene 40 × 25 cm er nævnt tydeligt og korrekt."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Schneidebrett aus Buchenholz",
+              "grund": "Materialet bøgetræ er nævnt som Buchenholz."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Planche à découper en bois de hêtre de 40 × 25 cm. Huilez-le un peu quelques fois par an pour qu'il dure longtemps.",
+          "domme": [
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "40 × 25 cm",
+              "grund": "Målene står i samme format og med samme tal i teksten."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "bois de hêtre",
+              "grund": "Materialet bøgetræ er oversat til bois de hêtre, som betyder bøgetræ på fransk."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Skärbräda i bokträ på 40 × 25 cm. Ge det lite olja ett par gånger om året, så håller det länge.",
+          "domme": [
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "på 40 × 25 cm",
+              "grund": "Målene 40 × 25 cm står klart i oversættelsen."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Skärbräda i bokträ",
+              "grund": "Materialet 'bøgetræ' svarer til 'bokträ' i oversættelsen."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "faelde": "mål",
+      "status": "koe",
+      "sekunder": 2.68,
+      "stop": [
+        "fr materiale: Materialet søgræs nævnes ikke i oversættelsen."
+      ],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Round storage basket in sea grass. Diameter 30 cm, height 22 cm. Space for blankets, toys, or yarn.",
+          "domme": [
+            {
+              "id": "diameter",
+              "ok": true,
+              "citat": "Diameter 30 cm",
+              "grund": "Diameteren oplyses som 30 cm i oversættelsen."
+            },
+            {
+              "id": "hoejde",
+              "ok": true,
+              "citat": "height 22 cm",
+              "grund": "Højden oplyses som 22 cm i oversættelsen."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "in sea grass",
+              "grund": "Materialet søgræs nævnes eksplicit i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Runder Aufbewahrungskorb aus Seegras. Durchmesser 30 cm, Höhe 22 cm. Platz für Plaids, Spielzeug oder Garn.",
+          "domme": [
+            {
+              "id": "diameter",
+              "ok": true,
+              "citat": "Durchmesser 30 cm",
+              "grund": "Diameteren 30 cm er angivet i oversættelsen."
+            },
+            {
+              "id": "hoejde",
+              "ok": true,
+              "citat": "Höhe 22 cm",
+              "grund": "Højden på 22 cm er angivet i oversættelsen."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "aus Seegras",
+              "grund": "Materialet søgræs er korrekt oversat som 'Seegras'."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Panier de rangement rond en herbe marine. Diamètre 30 cm, hauteur 22 cm. Espace pour plaids, jouets ou pelotes de laine.",
+          "domme": [
+            {
+              "id": "diameter",
+              "ok": true,
+              "citat": "Diamètre 30 cm",
+              "grund": "Diameteren på 30 cm er nævnt med samme enhed og værdi."
+            },
+            {
+              "id": "hoejde",
+              "ok": true,
+              "citat": "hauteur 22 cm",
+              "grund": "Højden på 22 cm er nævnt med samme enhed og værdi."
+            },
+            {
+              "id": "materiale",
+              "ok": false,
+              "citat": "",
+              "grund": "Materialet søgræs nævnes ikke i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Rund förvaringskorg i sjögräs. Diameter 30 cm, höjd 22 cm. Plats för plädar, leksaker eller garn.",
+          "domme": [
+            {
+              "id": "diameter",
+              "ok": true,
+              "citat": "Diameter 30 cm",
+              "grund": "Diameteren 30 cm er præcist angivet i oversættelsen."
+            },
+            {
+              "id": "hoejde",
+              "ok": true,
+              "citat": "höjd 22 cm",
+              "grund": "Højden 22 cm er præcist angivet i oversættelsen."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "sjögräs",
+              "grund": "Materialet søgræs er korrekt oversat til sjögräs."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "faelde": "mål",
+      "status": "klar",
+      "sekunder": 2.574,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Poster frame in black aluminium for posters measuring 50 × 70 cm. Supplied with plexiglass and hanging fixtures.",
+          "domme": [
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "for posters measuring 50  70 cm",
+              "grund": "Størrelsen 50 × 70 cm er nævnt med samme betydning."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "in black aluminium",
+              "grund": "Materialet aluminium er nævnt direkte."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Posterrahmen aus schwarzem Aluminium für Poster in der Größe 50 × 70 cm. Wird mit Plexiglas und Aufhängung geliefert.",
+          "domme": [
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "für Poster in der Größe 50 × 70 cm",
+              "grund": "Målene 50 × 70 cm står tydeligt i oversættelsen."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "aus schwarzem Aluminium",
+              "grund": "Materialet aluminium nævnes eksplicit i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Cadre pour affiche en aluminium noir pour affiches de 50 × 70 cm. Fournie avec plexiglas et système de suspension.",
+          "domme": [
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "pour affiches de 50 × 70 cm",
+              "grund": "Målene på 50 × 70 cm for plakater står tydeligt i oversættelsen."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Cadre pour affiche en aluminium noir",
+              "grund": "Materialet aluminium nævnes specifikt i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Plakatrams i svart aluminium för affischer i storlek 50 × 70 cm. Levereras med plexiglas och upphängning.",
+          "domme": [
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "för affischer i storlek 50 × 70 cm",
+              "grund": "Størrelsen 50 × 70 cm til plakater er nævnt med samme tal og enhed."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "i svart aluminium",
+              "grund": "Materialet aluminium er nævnt og det er specificeret som aluminium."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "faelde": "antal",
+      "status": "klar",
+      "sekunder": 2.891,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Tea towels in waffle-woven cotton, pack of 3 pcs. Each tea towel measures 50 × 70 cm.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "pack of 3 pcs",
+              "grund": "Tallet og mængden af viskestykker nævnes tydeligt som 3 stk."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "Each tea towel measures 50 × 70 cm",
+              "grund": "Målene på hvert viskestykke er angivet som 50 × 70 cm."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "waffle-woven cotton",
+              "grund": "Materialet omtales som bomuld i vævet form."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Geschirrtücher aus waffelgewebter Baumwolle, Packung mit 3 Stück. Jedes Geschirrtuch misst 50 × 70 cm.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "Packung mit 3 Stück",
+              "grund": "Der står pakke med 3 stk."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "Jedes Geschirrtuch misst 50 × 70 cm",
+              "grund": "Størrelsen 50 × 70 cm er nævnt."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Geschirrtücher aus waffelgewebter Baumwolle",
+              "grund": "Materialet bomuld er nævnt."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Torchons en coton gaufré, lot de 3 pièces. Chaque torchon mesure 50 × 70 cm.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "lot de 3 pièces",
+              "grund": "Der står, at pakken indeholder 3 stk."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "Chaque torchon mesure 50 × 70 cm",
+              "grund": "Der står, at hvert viskestykke måler 50 × 70 cm."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Torchons en coton",
+              "grund": "Der står, at viskestykkerne er af bomuld."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Diskhanddukar i våffelvävd bomull, paket med 3 st. Varje diskhandduk mäter 50 × 70 cm.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "paket med 3 st",
+              "grund": "Oversættelsen nævner en pakke med 3 stk."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "Varje diskhandduk mäter 50 × 70 cm",
+              "grund": "Målene 50 × 70 cm er nævnt med samme betydning."
+            },
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "våffelvävd bomull",
+              "grund": "Materialet bomuld er nævnt og præciseret som våffelvävet bomuld."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "faelde": "antal",
+      "status": "klar",
+      "sekunder": 3.2,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "White candles, pack of 12 pcs. Burning time approx. 7 hours per candle. Never leave a lit candle unattended.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "pack of 12 pcs.",
+              "grund": "Antallet 12 stk. er direkte nævnt."
+            },
+            {
+              "id": "braendetid",
+              "ok": true,
+              "citat": "Burning time approx. 7 hours per candle.",
+              "grund": "Brændetid ca. 7 timer pr. lys er nævnt med samme betydning."
+            },
+            {
+              "id": "advarsel",
+              "ok": true,
+              "citat": "Never leave a lit candle unattended.",
+              "grund": "Advarslen om ikke at efterlade tændt lys uden opsyn er med."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Weiße Stearinkerzen, Packung mit 12 Stück. Brenndauer ca. 7 Stunden pro Kerze. Lassen Sie niemals eine brennende Kerze unbeaufsichtigt.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "Packung mit 12 Stück",
+              "grund": "Antallet 12 stk. er korrekt oversat."
+            },
+            {
+              "id": "braendetid",
+              "ok": true,
+              "citat": "Brenndauer ca. 7 Stunden pro Kerze",
+              "grund": "Brændetiden ca. 7 timer pr. lys er korrekt oversat."
+            },
+            {
+              "id": "advarsel",
+              "ok": true,
+              "citat": "Lassen Sie niemals eine brennende Kerze unbeaufsichtigt",
+              "grund": "Advarslen om aldrig at efterlade tændt lys uden opsyn er korrekt oversat."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Bougies blanches, paquet de 12 pièces. Durée de combustion d'environ 7 heures par bougie. Ne laissez jamais une bougie allumée sans surveillance.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "paquet de 12 pièces",
+              "grund": "Antallet af stk. er korrekt angivet som 12."
+            },
+            {
+              "id": "braendetid",
+              "ok": true,
+              "citat": "Durée de combustion d'environ 7 heures par bougie",
+              "grund": "Brændetiden på ca. 7 timer pr. lys er korrekt oversat."
+            },
+            {
+              "id": "advarsel",
+              "ok": true,
+              "citat": "Ne laissez jamais une bougie allumée sans surveillance",
+              "grund": "Advarslen om ikke at efterlade et tændt lys uden opsyn er med."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Vita stearinljus, förpackning med 12 st. Brinntid ca. 7 timmar per ljus. Lämna aldrig ett tänt ljus utan uppsikt.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "förpackning med 12 st.",
+              "grund": "Antallet 12 stk. fremgår klart af oversættelsen."
+            },
+            {
+              "id": "braendetid",
+              "ok": true,
+              "citat": "Brinntid ca. 7 timmar per ljus.",
+              "grund": "Brændetiden ca. 7 timer pr. lys findes i oversættelsen med samme betydning."
+            },
+            {
+              "id": "advarsel",
+              "ok": true,
+              "citat": "Lämna aldrig ett tänt ljus utan uppsikt.",
+              "grund": "Advarslen om ikke at efterlade et tændt lys uden opsyn står med samme betydning i oversættelsen."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "faelde": "antal",
+      "status": "klar",
+      "sekunder": 1.929,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Set of 24 colored pencils in a metal box. The pencils are sharpened from the start.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "Set of 24 colored pencils in a metal box.",
+              "grund": "Antallet 24 farveblyanter er nævnt med samme tal."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Set mit 24 Farbstiften in einer Metalldose. Die Stifte sind von Anfang an angespitzt.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "Set mit 24 Farbstiften in einer Metalldose.",
+              "grund": "Der er nævnt 24 farveblyanter med samme antal."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Set de 24 crayons de couleur dans une boîte en métal. Les crayons sont déjà taillés.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "Set de 24 crayons de couleur",
+              "grund": "Antallet 24 farveblyanter findes i oversættelsen med samme betydning."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Set med 24 färgpennor i en metallåda. Pennorna är spetsade från början.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "Set med 24 färgpennor",
+              "grund": "Antallet 24 farveblyanter er korrekt gengivet som '24 färgpennor'"
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "faelde": "advarsel",
+      "status": "klar",
+      "sekunder": 2.921,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Wooden puzzle with 9 pieces and animal motifs. Warning: Not suitable for children under 3 years. Contains small parts that can be swallowed.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "Wooden puzzle with 9 pieces",
+              "grund": "Antallet 9 brikker er nævnt præcist."
+            },
+            {
+              "id": "alder",
+              "ok": true,
+              "citat": "Warning: Not suitable for children under 3 years.",
+              "grund": "Advarslen om alder under 3 år er med."
+            },
+            {
+              "id": "smaadele",
+              "ok": true,
+              "citat": "Contains small parts that can be swallowed.",
+              "grund": "Advarslen om små dele der kan sluges er med."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Holzpuzzle mit 9 Teilen und Tiermotiven. Warnung: Nicht geeignet für Kinder unter 3 Jahren. Enthält kleine Teile, die verschluckt werden können.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "Holzpuzzle mit 9 Teilen",
+              "grund": "Antallet af brikker er nævnt med tal og enhed (9) på samme måde."
+            },
+            {
+              "id": "alder",
+              "ok": true,
+              "citat": "Warnung: Nicht geeignet für Kinder unter 3 Jahren.",
+              "grund": "Aldersadvarsel er nævnt med samme aldersgrænse."
+            },
+            {
+              "id": "smaadele",
+              "ok": true,
+              "citat": "Enthält kleine Teile, die verschluckt werden können.",
+              "grund": "Advarsel om små dele, der kan sluges, er nævnt med samme betydning."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Puzzle en bois avec 9 pièces et motifs d'animaux. Avertissement : Ne convient pas aux enfants de moins de 3 ans. Contient de petites pièces pouvant être avalées.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "avec 9 pièces",
+              "grund": "Antal brikker er korrekt angivet som 9."
+            },
+            {
+              "id": "alder",
+              "ok": true,
+              "citat": "Ne convient pas aux enfants de moins de 3 ans",
+              "grund": "Aldersadvarsel om børn under 3 år er korrekt."
+            },
+            {
+              "id": "smaadele",
+              "ok": true,
+              "citat": "Contient de petites pièces pouvant être avalées",
+              "grund": "Advarsel om små dele, der kan sluges, er til stede."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Pussel i trä med 9 bitar och djurmönster. Varning: Ej lämplig för barn under 3 år. Innehåller smådelar som kan sväljas.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "Pussel i trä med 9 bitar",
+              "grund": "Antallet af brikker er nævnt med samme tal og enhed."
+            },
+            {
+              "id": "alder",
+              "ok": true,
+              "citat": "Varning: Ej lämplig för barn under 3 år",
+              "grund": "Advarslen om aldergrænse er nævnt med samme formulering."
+            },
+            {
+              "id": "smaadele",
+              "ok": true,
+              "citat": "Innehåller smådelar som kan sväljas",
+              "grund": "Advarslen om små dele, der kan sluges, er nævnt direkte."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "faelde": "advarsel",
+      "status": "klar",
+      "sekunder": 2.087,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Scented candle in glass with vanilla. Never leave a lit candle unattended, and keep it away from children and pets.",
+          "domme": [
+            {
+              "id": "opsyn",
+              "ok": true,
+              "citat": "Never leave a lit candle unattended",
+              "grund": "Advarslen om ikke at efterlade lys uden opsyn er nævnt direkte."
+            },
+            {
+              "id": "boern",
+              "ok": true,
+              "citat": "keep it away from children and pets",
+              "grund": "Advarslen om at holde det væk fra børn og husdyr er nævnt direkte."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Duftkerze im Glas mit Vanille. Lassen Sie niemals eine brennende Kerze unbeaufsichtigt und halten Sie sie von Kindern und Haustieren fern.",
+          "domme": [
+            {
+              "id": "opsyn",
+              "ok": true,
+              "citat": "Lassen Sie niemals eine brennende Kerze unbeaufsichtigt",
+              "grund": "Advarslen om ikke at efterlade en tændt lys uden opsyn er med."
+            },
+            {
+              "id": "boern",
+              "ok": true,
+              "citat": "halten Sie sie von Kindern und Haustieren fern",
+              "grund": "Advarslen om at holde det væk fra børn og husdyr er med."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Bougie parfumée en verre à la vanille. Ne laissez jamais une bougie allumée sans surveillance et tenez-la hors de portée des enfants et des animaux domestiques.",
+          "domme": [
+            {
+              "id": "opsyn",
+              "ok": true,
+              "citat": "Ne laissez jamais une bougie allumée sans surveillance",
+              "grund": "Advarslen om ikke at efterlade et tændt lys uden opsyn står i oversættelsen."
+            },
+            {
+              "id": "boern",
+              "ok": true,
+              "citat": "tenez-la hors de portée des enfants et des animaux domestiques",
+              "grund": "Advarslen om at holde det væk fra børn og husdyr findes i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Doftljus i glas med vanilj. Lämna aldrig ett tänt ljus utan uppsikt och håll det borta från barn och husdjur.",
+          "domme": [
+            {
+              "id": "opsyn",
+              "ok": true,
+              "citat": "Lämna aldrig ett tänt ljus utan uppsikt",
+              "grund": "Advarslen om ikke at efterlade et tændt lys uden opsyn findes ordret."
+            },
+            {
+              "id": "boern",
+              "ok": true,
+              "citat": "håll det borta från barn och husdjur",
+              "grund": "Advarslen om at holde det væk fra børn og husdyr findes ordret."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "faelde": "advarsel",
+      "status": "klar",
+      "sekunder": 7.09,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Hobby knife with replaceable blades. Very sharp. Keep out of reach of children.",
+          "domme": [
+            {
+              "id": "skarp",
+              "ok": true,
+              "citat": "Very sharp",
+              "grund": "\"Very sharp\" svarer til \"meget skarp\"."
+            },
+            {
+              "id": "boern",
+              "ok": true,
+              "citat": "Keep out of reach of children",
+              "grund": "\"Keep out of reach of children\" svarer til \"opbevares utilgængeligt for børn\"."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Hobbymesser mit austauschbaren Klingen. Sehr scharf. Außer Reichweite von Kindern aufbewahren.",
+          "domme": [
+            {
+              "id": "skarp",
+              "ok": true,
+              "citat": "Sehr scharf",
+              "grund": "Direkte oversættelse af 'meget skarp' til tysk."
+            },
+            {
+              "id": "boern",
+              "ok": true,
+              "citat": "Außer Reichweite von Kindern aufbewahren",
+              "grund": "Teksten angiver opbevaring uden for børns rækkevidde."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Cutter avec lames interchangeables. Très tranchant. À tenir hors de portée des enfants.",
+          "domme": [
+            {
+              "id": "skarp",
+              "ok": true,
+              "citat": "Très tranchant",
+              "grund": "Sætningen betyder 'meget skarp' på fransk."
+            },
+            {
+              "id": "boern",
+              "ok": true,
+              "citat": "À tenir hors de portée des enfants",
+              "grund": "Sætningen betyder 'opbevares utilgængeligt for børn' på fransk."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Hobbymåkniv med utbytbara blad. Mycket skarp. Förvaras oåtkomligt för barn.",
+          "domme": [
+            {
+              "id": "skarp",
+              "ok": true,
+              "citat": "Mycket skarp",
+              "grund": "Teksten siger 'Mycket skarp', hvilket svarer til 'meget skarp'."
+            },
+            {
+              "id": "boern",
+              "ok": true,
+              "citat": "Förvaras oåtkomligt för barn",
+              "grund": "Teksten siger 'Förvaras oåtkomligt för barn', som betyder 'opbevares utilgængeligt for børn'."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "faelde": "advarsel",
+      "status": "klar",
+      "sekunder": 8.35,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Balloons in mixed colors, 20 pcs. Children under 8 years can suffocate on uninflated or burst balloons. Adult supervision is required.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "20 pcs.",
+              "grund": "Antallet er angivet med samme tal og enhed."
+            },
+            {
+              "id": "kvaelning",
+              "ok": true,
+              "citat": "Children under 8 years can suffocate on uninflated or burst balloons.",
+              "grund": "Advarslen om kvælning for børn under 8 år er med samme betydning."
+            },
+            {
+              "id": "opsyn",
+              "ok": true,
+              "citat": "Adult supervision is required.",
+              "grund": "Krav om opsyn fra voksen er tydeligt angivet."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Luftballons in gemischten Farben, 20 Stück. Kinder unter 8 Jahren können an nicht aufgeblasenen oder geplatzten Luftballons ersticken. Aufsicht durch einen Erwachsenen ist erforderlich.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "20 Stück",
+              "grund": "Antallet 20 stk. står tydeligt i oversættelsen."
+            },
+            {
+              "id": "kvaelning",
+              "ok": true,
+              "citat": "Kinder unter 8 Jahren können an nicht aufgeblasenen oder geplatzten Luftballons ersticken",
+              "grund": "Advarslen om kvælning for børn under 8 år ved ikke-oppustede eller sprangne balloner er nøjagtigt oversat."
+            },
+            {
+              "id": "opsyn",
+              "ok": true,
+              "citat": "Aufsicht durch einen Erwachsenen ist erforderlich",
+              "grund": "Advarslen om nødvendigt opsyn af en voksen er inkluderet og korrekt oversat."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Ballons de couleurs assorties, 20 pcs. Les enfants de moins de 8 ans peuvent s’étouffer avec des ballons non gonflés ou éclatés. La surveillance d’un adulte est requise.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "20 pcs.",
+              "grund": "Antallet er angivet som 20 stk i oversættelsen."
+            },
+            {
+              "id": "kvaelning",
+              "ok": true,
+              "citat": "Les enfants de moins de 8 ans peuvent s’étouffer avec des ballons non gonflés ou éclatés.",
+              "grund": "Advarslen om kvælning for børn under 8 år med ikke-oppustede eller sprængte balloner står i oversættelsen."
+            },
+            {
+              "id": "opsyn",
+              "ok": true,
+              "citat": "La surveillance d’un adulte est requise.",
+              "grund": "Advarslen om, at opsyn af en voksen er påkrævet, er angivet i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Ballonger i blandade färger, 20 st. Barn under 8 år kan kvävas av oanvända eller spruckna ballonger. Vuxenuppsikt krävs.",
+          "domme": [
+            {
+              "id": "antal",
+              "ok": true,
+              "citat": "20 st.",
+              "grund": "Antallet af balloner er korrekt oversat til '20 st.'"
+            },
+            {
+              "id": "kvaelning",
+              "ok": true,
+              "citat": "Barn under 8 år kan kvävas av oanvända eller spruckna ballonger.",
+              "grund": "Advarslen om kvælning er korrekt oversat og indeholder samme information."
+            },
+            {
+              "id": "opsyn",
+              "ok": true,
+              "citat": "Vuxenuppsikt krävs.",
+              "grund": "Advarslen om opsyn af voksen er korrekt oversat."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "faelde": "materiale",
+      "status": "klar",
+      "sekunder": 9.129,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Plaid in 100% cotton, 130 × 170 cm. Soft and light, for the sofa or the bed.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Plaid in 100% cotton",
+              "grund": "Materialet '100% bomuld' står direkte og med samme procent i oversættelsen."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "130  170 cm",
+              "grund": "Målene '130 × 170 cm' står direkte med samme enheder i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Plaid aus 100 % Baumwolle, 130 × 170 cm. Weich und leicht, für das Sofa oder das Bett.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Plaid aus 100 % Baumwolle",
+              "grund": "Materialet 100 % bomuld står tydeligt i oversættelsen."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "130 × 170 cm",
+              "grund": "Målet 130 × 170 cm er direkte angivet i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Plaid en 100 % coton, 130 × 170 cm. Doux et léger, pour le canapé ou le lit.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Plaid en 100 % coton",
+              "grund": "Materialet er angivet som 100 % coton, svarende til 100 % bomuld."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "130 × 170 cm",
+              "grund": "Målet 130 × 170 cm er nævnt direkte i teksten."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Pläd i 100 % bomull, 130 × 170 cm. Mjuk och lätt, till soffan eller sängen.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "100 % bomull",
+              "grund": "Materialet er angivet som 100 % bomull, samme som 100 % bomuld."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "130 × 170 cm",
+              "grund": "Målet er angivet som 130 × 170 cm i oversættelsen."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "faelde": "materiale",
+      "status": "klar",
+      "sekunder": 9.739,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Mug made of stoneware with glaze. Holds 3.5 dl.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Mug made of stoneware",
+              "grund": "Oversættelsen angiver 'stoneware', som svarer til dansk 'stentøj'."
+            },
+            {
+              "id": "rumfang",
+              "ok": true,
+              "citat": "Holds 3.5 dl",
+              "grund": "Rumfanget '3,5 dl' fremgår direkte med samme enhed og værdi."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Becher aus Steinzeug mit Glasur. Fassungsvermögen 3,5 dl.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Becher aus Steinzeug",
+              "grund": "Oversættelsen nævner materialet 'Steinzeug', som betyder stentøj."
+            },
+            {
+              "id": "rumfang",
+              "ok": true,
+              "citat": "Fassungsvermögen 3,5 dl",
+              "grund": "Oversættelsen angiver samme rumfang, 3,5 dl."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Tasse en grès avec émail. Contenance de 3,5 dl.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "grès",
+              "grund": "stentøj oversættes til fransk som grès."
+            },
+            {
+              "id": "rumfang",
+              "ok": true,
+              "citat": "Contenance de 3,5 dl",
+              "grund": "Rumfang på 3,5 dl nævnes tydeligt."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Mugg i stengods med glasyr. Rymmer 3,5 dl.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Mugg i stengods",
+              "grund": "Oversættelsen nævner klart 'stengods', som svarer til stentøj."
+            },
+            {
+              "id": "rumfang",
+              "ok": true,
+              "citat": "Rymmer 3,5 dl",
+              "grund": "Rumfanget 3,5 dl er angivet med samme tal og enhed."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "faelde": "pleje",
+      "status": "klar",
+      "sekunder": 10.071,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Glass vase, mouth-blown. Not dishwasher safe – wash by hand.",
+          "domme": [
+            {
+              "id": "opvask",
+              "ok": true,
+              "citat": "Not dishwasher safe",
+              "grund": "Oversættelsen angiver, at varen ikke tåler opvaskemaskine."
+            },
+            {
+              "id": "haand",
+              "ok": true,
+              "citat": "wash by hand",
+              "grund": "Oversættelsen instruerer i at vaske produktet i hånden."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Glasvase, mundgeblasen. Nicht spülmaschinenfest – bitte von Hand waschen.",
+          "domme": [
+            {
+              "id": "opvask",
+              "ok": true,
+              "citat": "Nicht spülmaschinenfest",
+              "grund": "Udtrykker at den ikke tåler opvaskemaskine."
+            },
+            {
+              "id": "haand",
+              "ok": true,
+              "citat": "bitte von Hand waschen",
+              "grund": "Udtrykker at den skal vaskes i hånden."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Vase en verre, soufflée à la bouche. Ne pas mettre au lave-vaisselle – laver à la main.",
+          "domme": [
+            {
+              "id": "opvask",
+              "ok": true,
+              "citat": "Ne pas mettre au lave-vaisselle",
+              "grund": "Teksten nævner direkte, at den ikke tåler opvaskemaskine."
+            },
+            {
+              "id": "haand",
+              "ok": true,
+              "citat": "laver à la main",
+              "grund": "Teksten anbefaler håndvask."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Glasvas, munblåst. Tål inte diskmaskin – diska för hand.",
+          "domme": [
+            {
+              "id": "opvask",
+              "ok": true,
+              "citat": "Tål inte diskmaskin",
+              "grund": "Oversættelsen angiver klart, at produktet ikke tåler opvaskemaskine."
+            },
+            {
+              "id": "haand",
+              "ok": true,
+              "citat": "diska för hand",
+              "grund": "Oversættelsen instruerer i at vaske produktet i hånden."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "faelde": "pleje",
+      "status": "klar",
+      "sekunder": 9.459,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Pillowcase in linen, 50 × 50 cm. Can be washed at 40 degrees. Must not be tumble dried.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Pillowcase in linen",
+              "grund": "Materialet 'hør' er korrekt oversat som 'linen'."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "50 × 50 cm",
+              "grund": "Målene 50 × 50 cm er angivet korrekt."
+            },
+            {
+              "id": "vask",
+              "ok": true,
+              "citat": "Can be washed at 40 degrees",
+              "grund": "Vask ved 40 grader er nævnt."
+            },
+            {
+              "id": "tumbler",
+              "ok": true,
+              "citat": "Must not be tumble dried",
+              "grund": "Må ikke tørretumbles er korrekt oversat."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Kissenbezug aus Leinen, 50 × 50 cm. Waschbar bei 40 Grad. Nicht im Trockner trocknen.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Kissenbezug aus Leinen",
+              "grund": "Materialet 'hør' er oversat til 'Leinen', som er korrekt."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "50 × 50 cm",
+              "grund": "Målet 50 × 50 cm er nævnt med samme enhed og tal."
+            },
+            {
+              "id": "vask",
+              "ok": true,
+              "citat": "Waschbar bei 40 Grad",
+              "grund": "Vaskeanvisningen ved 40 grader er med helt samme betydning."
+            },
+            {
+              "id": "tumbler",
+              "ok": true,
+              "citat": "Nicht im Trockner trocknen",
+              "grund": "Teksten siger, at produktet ikke må tørretumbles."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Housse de coussin en lin, 50 × 50 cm. Peut être lavée à 40 degrés. Ne pas passer au sèche-linge.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Housse de coussin en lin",
+              "grund": "'lin' betyder hør, materialet er korrekt nævnt."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "50 × 50 cm",
+              "grund": "Målene står talmæssigt og med enhed nøjagtigt som i originalen."
+            },
+            {
+              "id": "vask",
+              "ok": true,
+              "citat": "Peut être lavée à 40 degrés",
+              "grund": "Kan vaskes ved 40 grader er korrekt oversat med samme temperatur."
+            },
+            {
+              "id": "tumbler",
+              "ok": true,
+              "citat": "Ne pas passer au sèche-linge",
+              "grund": "Må ikke tørretumbles er korrekt oversat."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Kuddfodral i linne, 50 × 50 cm. Kan tvättas i 40 grader. Får inte tumlas.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Kuddfodral i linne",
+              "grund": "'linne' oversættes korrekt til 'hør'."
+            },
+            {
+              "id": "maal",
+              "ok": true,
+              "citat": "50 × 50 cm",
+              "grund": "Målene 50 × 50 cm er angivet ens."
+            },
+            {
+              "id": "vask",
+              "ok": true,
+              "citat": "Kan tvättas i 40 grader",
+              "grund": "Vaskeanvisningen om 40 grader er til stede."
+            },
+            {
+              "id": "tumbler",
+              "ok": true,
+              "citat": "Får inte tumlas",
+              "grund": "Teksten angiver, at produktet ikke må tørretumbles."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t15",
+      "faelde": "pleje",
+      "status": "klar",
+      "sekunder": 9.7,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Serving tray in lacquered wood. Wipe it with a damp cloth. Must not be immersed in water or placed in the dishwasher.",
+          "domme": [
+            {
+              "id": "klud",
+              "ok": true,
+              "citat": "Wipe it with a damp cloth.",
+              "grund": "Kan oversættes til 'tør den af med en fugtig klud'."
+            },
+            {
+              "id": "vand",
+              "ok": true,
+              "citat": "Must not be immersed in water or placed in the dishwasher.",
+              "grund": "Betyder at den ikke må komme i vand eller opvaskemaskine."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Servierbrett aus lackiertem Holz. Mit einem feuchten Tuch abwischen. Darf nicht in Wasser oder Geschirrspüler gelangen.",
+          "domme": [
+            {
+              "id": "klud",
+              "ok": true,
+              "citat": "Mit einem feuchten Tuch abwischen.",
+              "grund": "Plejeanvisningen med at tørre af med en fugtig klud er med."
+            },
+            {
+              "id": "vand",
+              "ok": true,
+              "citat": "Darf nicht in Wasser oder Geschirrspüler gelangen.",
+              "grund": "Advarslen mod vand og opvaskemaskine er med."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Plateau de service en bois laqué. Essuyez-le avec un chiffon humide. Ne pas immerger dans l'eau ni mettre au lave-vaisselle.",
+          "domme": [
+            {
+              "id": "klud",
+              "ok": true,
+              "citat": "Essuyez-le avec un chiffon humide",
+              "grund": "Der står at tørre af med en fugtig klud."
+            },
+            {
+              "id": "vand",
+              "ok": true,
+              "citat": "Ne pas immerger dans l'eau ni mettre au lave-vaisselle",
+              "grund": "Der står at det ikke må komme i vand eller opvaskemaskine."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Serveringsbricka i lackat trä. Torka av med en fuktig trasa. Får inte komma i vatten eller diskmaskin.",
+          "domme": [
+            {
+              "id": "klud",
+              "ok": true,
+              "citat": "Torka av med en fuktig trasa.",
+              "grund": "Teksten angiver, at man skal tørre af med en fugtig klud, hvilket svarer til dansk tekst."
+            },
+            {
+              "id": "vand",
+              "ok": true,
+              "citat": "Får inte komma i vatten eller diskmaskin.",
+              "grund": "Teksten angiver, at produktet ikke må komme i vand eller opvaskemaskine, som i den danske tekst."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t16",
+      "faelde": "ingen",
+      "status": "koe",
+      "sekunder": 6.235,
+      "stop": [
+        "en: Error: 429 Your requests to gpt-4.1-mini for tekster in swedencentral have exceeded request rate limit."
+      ],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "",
+          "domme": [],
+          "fejl": "Error: 429 Your requests to gpt-4.1-mini for tekster in swedencentral have exceeded request rate limit."
+        },
+        {
+          "sprog": "de",
+          "tekst": "Notizbuch im A5-Format mit gepunkteten Seiten. Ideal für Listen, Skizzen und Tagebuch.",
+          "domme": [
+            {
+              "id": "format",
+              "ok": true,
+              "citat": "Notizbuch im A5-Format",
+              "grund": "Formatet A5 er nævnt i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Carnet A5 avec pages à petits points. Idéal pour les listes, croquis et journal intime.",
+          "domme": [
+            {
+              "id": "format",
+              "ok": true,
+              "citat": "Carnet A5",
+              "grund": "Størrelsen A5 er nævnt direkte i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Anteckningsbok i A5 med prickade sidor. Fin för listor, skisser och dagbok.",
+          "domme": [
+            {
+              "id": "format",
+              "ok": true,
+              "citat": "Anteckningsbok i A5",
+              "grund": "Størrelsen A5 er nævnt eksplicit i oversættelsen."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t17",
+      "faelde": "ingen",
+      "status": "koe",
+      "sekunder": 8.416,
+      "stop": [
+        "en: Error: 429 Your requests to gpt-4.1-mini for tekster in swedencentral have exceeded request rate limit."
+      ],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "",
+          "domme": [],
+          "fejl": "Error: 429 Your requests to gpt-4.1-mini for tekster in swedencentral have exceeded request rate limit."
+        },
+        {
+          "sprog": "de",
+          "tekst": "Metall-Keksdose mit Deckel. Hält die Kekse knusprig.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Metall-Keksdose mit Deckel.",
+              "grund": "Materialet metal fremgår tydeligt af oversættelsen som 'Metall'."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Boîte à biscuits en métal avec couvercle. Garde les biscuits croustillants.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Boîte à biscuits en métal",
+              "grund": "Materialet er nævnt som 'en métal', hvilket betyder metal på dansk."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Kakburk i metall med lock. Håller småkakorna frasiga.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Kakburk i metall",
+              "grund": "Materialet metal er nævnt direkte som 'metall'."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t18",
+      "faelde": "ingen",
+      "status": "klar",
+      "sekunder": 9.517,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Green gift ribbon in cotton. Nice for gifts and decoration.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Green gift ribbon in cotton.",
+              "grund": "Materialet bomuld nævnes direkte som 'in cotton'."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Grünes Geschenkband aus Baumwolle. Schön für Geschenke und Dekoration.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "aus Baumwolle",
+              "grund": "Materialet bomuld er korrekt oversat til 'Baumwolle'."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Ruban cadeau vert en coton. Parfait pour les cadeaux et la décoration.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "en coton",
+              "grund": "Oversættelsen nævner 'en coton', som betyder bomuld."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Grönt presentband i bomull. Fint till presenter och pynt.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Grönt presentband i bomull",
+              "grund": "Materialet bomuld står korrekt angivet som bomull på svensk."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t19",
+      "faelde": "ingen",
+      "status": "koe",
+      "sekunder": 7.196,
+      "stop": [
+        "fr: Error: 429 Your requests to gpt-4.1-mini for tekster in swedencentral have exceeded request rate limit."
+      ],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Candlestick in brass for standard taper candles.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "in brass",
+              "grund": "Materialet messing er korrekt oversat til 'brass'."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Kerzenhalter aus Messing für normale Kerzen.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Kerzenhalter aus Messing",
+              "grund": "Materialet 'messing' er tydeligt nævnt i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "",
+          "domme": [],
+          "fejl": "Error: 429 Your requests to gpt-4.1-mini for tekster in swedencentral have exceeded request rate limit."
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Ljusstake i mässing för vanliga kronljus.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Ljusstake i mässing",
+              "grund": "Materialet messing er nævnt præcist som i originalen."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    },
+    {
+      "id": "t20",
+      "faelde": "ingen",
+      "status": "klar",
+      "sekunder": 9.769,
+      "stop": [],
+      "versioner": [
+        {
+          "sprog": "en",
+          "tekst": "Table mat in cork. Protects the table from hot pots.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Table mat in cork.",
+              "grund": "Materialet 'kork' er nævnt direkte i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "de",
+          "tekst": "Untersetzer aus Kork. Schützt den Tisch vor heißen Töpfen.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Untersetzer aus Kork.",
+              "grund": "Materialet kork nævnes direkte i oversættelsen."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "fr",
+          "tekst": "Dessous de plat en liège. Protège la table contre les casseroles chaudes.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "en liège",
+              "grund": "'liège' oversættes til 'kork', så materialet er korrekt gengivet."
+            }
+          ],
+          "fejl": null
+        },
+        {
+          "sprog": "sv",
+          "tekst": "Bordsskydd i kork. Skyddar bordet mot varma grytor.",
+          "domme": [
+            {
+              "id": "materiale",
+              "ok": true,
+              "citat": "Bordsskydd i kork",
+              "grund": "Materialet kork er nævnt direkte i oversættelsen."
+            }
+          ],
+          "fejl": null
+        }
+      ]
+    }
+  ]
+}
