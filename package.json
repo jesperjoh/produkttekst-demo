@@ -12,6 +12,8 @@
     "dev:api": "tsx --env-file=.env scripts/dev-api.ts",
     "dev:web": "vite --config web/vite.config.ts",
     "build:web": "vite build --config web/vite.config.ts",
+    "build:api": "esbuild api/src/index.ts --bundle --platform=node --target=node22 --format=cjs --outfile=api/dist/index.js --external:@azure/functions",
+    "build": "npm run build:web && npm run build:api",
     "typecheck": "tsc && tsc -p web"
   },
   "dependencies": {

@@ -4,6 +4,8 @@ Oversætter danske produkttekster til engelsk, tysk, fransk og svensk og tjekker
 
 Bygget i Microsoft Foundry med gpt-4.1-mini. Testteksterne er skrevet til demoen og handler om almindelige ting fra et hjem.
 
+Siden kører på Azure Static Web Apps: https://blue-wave-09c28a10f.5.azurestaticapps.net (kræver adgangskode, fordi hvert kald koster penge).
+
 ## Sådan virker tjekket
 
 1. Modellen oversætter teksten.
@@ -35,6 +37,7 @@ Priserne er Microsofts listepriser for global behandling: 0,40 USD pr. million t
 - 20 tekster og 12 kendte oversættelser er et lille testsæt, skrevet af mig. To kørsler er ikke en statistik.
 - Fakta er skrevet i hånden. I drift skal de komme fra produktdata, ikke fra en model.
 - Kaldene behandles globalt. I drift ville jeg bruge DataZone, så de bliver i EU (cirka 10 % dyrere: 0,44 og 1,76 USD).
+- Siden og API'et ligger i East US 2, fordi West Europe ikke tog imod nye Static Web Apps (8/12 2026). Der går ingen persondata igennem demoen; i drift skal det ligge i EU.
 - Tjekket ser kun efter de fakta, det får. En oversættelse, der tilføjer noget forkert, bliver ikke fanget.
 
 ## Siden
