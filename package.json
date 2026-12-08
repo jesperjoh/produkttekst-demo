@@ -8,7 +8,7 @@
     "ping": "tsx --env-file=.env src/ping.ts",
     "test:tekster": "tsx --env-file=.env src/koer-test.ts",
     "test:tjek": "tsx --env-file=.env src/koer-tjek-test.ts",
-    "test:tal": "tsx src/tal.test.ts",
+    "test:vaern": "tsx src/vaern.test.ts",
     "typecheck": "tsc"
   },
   "dependencies": {

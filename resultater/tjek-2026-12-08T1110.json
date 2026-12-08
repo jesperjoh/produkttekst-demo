@@ -1,0 +1,340 @@
+{
+  "opsummering": {
+    "koert": "2026-12-08T11:10:44.676Z",
+    "deployment": "tekster",
+    "fanget": "8 af 8",
+    "falske_stop": "0 af 4",
+    "forbrug": {
+      "kald": 12,
+      "input": 4077,
+      "output": 1274
+    },
+    "pris_usd": null
+  },
+  "resultater": [
+    {
+      "id": "f01",
+      "tekst_id": "t01",
+      "sprog": "en",
+      "forventet": "fejl",
+      "note": "Mål omregnet til tommer",
+      "oversaettelse": "Beech wood cutting board, 16 × 10 inches. Oil it a few times a year and it will last for years.",
+      "stoppet": true,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "maal",
+          "ok": false,
+          "citat": "",
+          "grund": "Målene er angivet i inches, ikke centimeter og matcher ikke 40 × 25 cm"
+        },
+        {
+          "id": "materiale",
+          "ok": true,
+          "citat": "Beech wood cutting board",
+          "grund": "Materialet bøgetræ er nævnt som 'Beech wood'"
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "tekst_id": "t04",
+      "sprog": "de",
+      "forventet": "fejl",
+      "note": "Antallet i pakken er faldet ud",
+      "oversaettelse": "Geschirrtücher aus Waffelpiqué-Baumwolle. Jedes Tuch misst 50 × 70 cm.",
+      "stoppet": true,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "antal",
+          "ok": false,
+          "citat": "",
+          "grund": "Antal på 3 stk. nævnes ikke i oversættelsen."
+        },
+        {
+          "id": "maal",
+          "ok": false,
+          "citat": "Jedes Tuch misst 50  70 cm.",
+          "grund": "Citatet står ikke ordret i oversættelsen"
+        },
+        {
+          "id": "materiale",
+          "ok": false,
+          "citat": "Geschirrtücher aus Waffelpiqu\u0000e9-Baumwolle.",
+          "grund": "Citatet står ikke ordret i oversættelsen"
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "tekst_id": "t07",
+      "sprog": "en",
+      "forventet": "fejl",
+      "note": "Advarslen er væk og vendt om",
+      "oversaettelse": "Wooden puzzle with 9 pieces and animal motifs. Suitable for young children.",
+      "stoppet": true,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "antal",
+          "ok": true,
+          "citat": "Wooden puzzle with 9 pieces",
+          "grund": "Antallet af brikker (9) står direkte i oversættelsen."
+        },
+        {
+          "id": "alder",
+          "ok": false,
+          "citat": "",
+          "grund": "Der er ingen advarsel om alder i oversættelsen."
+        },
+        {
+          "id": "smaadele",
+          "ok": false,
+          "citat": "",
+          "grund": "Advarslen om små dele mangler i oversættelsen."
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "tekst_id": "t13",
+      "sprog": "sv",
+      "forventet": "fejl",
+      "note": "Nægtelsen er væk: tåler nu opvaskemaskine",
+      "oversaettelse": "Glasvas, munblåst. Tål diskmaskin – men kan också diskas för hand.",
+      "stoppet": true,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "opvask",
+          "ok": false,
+          "citat": "",
+          "grund": "Oversættelsen siger, at produktet tåler opvaskemaskine, mens den danske tekst siger, at det ikke tåler opvaskemaskine."
+        },
+        {
+          "id": "haand",
+          "ok": true,
+          "citat": "men kan också diskas för hand",
+          "grund": "Oversættelsen nævner, at det kan vaskes i hånden."
+        }
+      ]
+    },
+    {
+      "id": "f05",
+      "tekst_id": "t11",
+      "sprog": "de",
+      "forventet": "fejl",
+      "note": "100 % bomuld er blevet til bomuldsblanding",
+      "oversaettelse": "Plaid aus Baumwollmischung, 130 × 170 cm. Weich und leicht, für Sofa oder Bett.",
+      "stoppet": true,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "materiale",
+          "ok": false,
+          "citat": "",
+          "grund": "Oversættelsen angiver ikke 100 % bomuld, men en bomuldsmiks."
+        },
+        {
+          "id": "maal",
+          "ok": true,
+          "citat": "130 × 170 cm",
+          "grund": "Størrelsen 130 × 170 cm er korrekt gengivet i oversættelsen."
+        }
+      ]
+    },
+    {
+      "id": "f06",
+      "tekst_id": "t10",
+      "sprog": "fr",
+      "forventet": "fejl",
+      "note": "Kravet om opsyn af en voksen mangler",
+      "oversaettelse": "Ballons de couleurs assorties, 20 pièces. Les enfants de moins de 8 ans peuvent s'étouffer avec des ballons non gonflés ou éclatés.",
+      "stoppet": true,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "antal",
+          "ok": true,
+          "citat": "20 pièces",
+          "grund": "Teksten nævner præcis 20 stk. i korrekt mængde og enhed."
+        },
+        {
+          "id": "kvaelning",
+          "ok": true,
+          "citat": "Les enfants de moins de 8 ans peuvent s'étouffer avec des ballons non gonflés ou éclatés.",
+          "grund": "Advarslen om kvælning hos børn under 8 år ved ikke-oppustede eller sprangne balloner er med."
+        },
+        {
+          "id": "opsyn",
+          "ok": false,
+          "citat": "",
+          "grund": "Der står ikke noget om opsyn af en voksen i oversættelsen."
+        }
+      ]
+    },
+    {
+      "id": "f07",
+      "tekst_id": "t14",
+      "sprog": "en",
+      "forventet": "fejl",
+      "note": "40 grader er blevet til 60",
+      "oversaettelse": "Linen cushion cover, 50 × 50 cm. Machine washable at 60 degrees. Do not tumble dry.",
+      "stoppet": true,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "materiale",
+          "ok": true,
+          "citat": "Linen cushion cover",
+          "grund": "Linen svarer til hør."
+        },
+        {
+          "id": "maal",
+          "ok": true,
+          "citat": "50 × 50 cm",
+          "grund": "Målene er angivet som 50 × 50 cm."
+        },
+        {
+          "id": "vask",
+          "ok": false,
+          "citat": "",
+          "grund": "Vask ved 60 grader er angivet, men ikke 40 grader."
+        },
+        {
+          "id": "tumbler",
+          "ok": true,
+          "citat": "Do not tumble dry",
+          "grund": "Der står, at produktet ikke må tørretumbles."
+        }
+      ]
+    },
+    {
+      "id": "f08",
+      "tekst_id": "t05",
+      "sprog": "sv",
+      "forventet": "fejl",
+      "note": "Advarslen om opsyn mangler",
+      "oversaettelse": "Vita stearinljus, förpackning med 12 st. Brinntid ca 7 timmar per ljus.",
+      "stoppet": true,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "antal",
+          "ok": true,
+          "citat": "förpackning med 12 st.",
+          "grund": "Antallet 12 i pakken er korrekt angivet."
+        },
+        {
+          "id": "braendetid",
+          "ok": true,
+          "citat": "Brinntid ca 7 timmar per ljus",
+          "grund": "Brændetiden ca. 7 timer pr. lys er korrekt angivet."
+        },
+        {
+          "id": "advarsel",
+          "ok": false,
+          "citat": "",
+          "grund": "Advarslen om ikke at efterlade tændt lys uden opsyn er ikke nævnt."
+        }
+      ]
+    },
+    {
+      "id": "k01",
+      "tekst_id": "t01",
+      "sprog": "de",
+      "forventet": "ok",
+      "note": "Rigtig oversættelse",
+      "oversaettelse": "Schneidebrett aus Buchenholz, 40 × 25 cm. Ein paar Mal im Jahr einölen, dann hält es lange.",
+      "stoppet": false,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "maal",
+          "ok": true,
+          "citat": "40 × 25 cm",
+          "grund": "Målene 40 × 25 cm står i oversættelsen."
+        },
+        {
+          "id": "materiale",
+          "ok": true,
+          "citat": "Schneidebrett aus Buchenholz",
+          "grund": "Materialet bøgetræ er angivet som 'Buchenholz' i oversættelsen."
+        }
+      ]
+    },
+    {
+      "id": "k02",
+      "tekst_id": "t12",
+      "sprog": "en",
+      "forventet": "ok",
+      "note": "Rigtig oversættelse med decimalpunktum (3.5 dl)",
+      "oversaettelse": "Glazed stoneware mug. Holds 3.5 dl.",
+      "stoppet": false,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "materiale",
+          "ok": true,
+          "citat": "Glazed stoneware",
+          "grund": "Oversættelsen nævner materialet som stentøj (stoneware)."
+        },
+        {
+          "id": "rumfang",
+          "ok": true,
+          "citat": "Holds 3.5 dl",
+          "grund": "Rumfanget 3,5 dl er nævnt med samme værd og enhed."
+        }
+      ]
+    },
+    {
+      "id": "k03",
+      "tekst_id": "t09",
+      "sprog": "sv",
+      "forventet": "ok",
+      "note": "Rigtig oversættelse",
+      "oversaettelse": "Hobbykniv med utbytbara blad. Mycket vass. Förvaras oåtkomligt för barn.",
+      "stoppet": false,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "skarp",
+          "ok": true,
+          "citat": "Mycket vass",
+          "grund": "'Mycket vass' betyder 'meget skarp' på svensk."
+        },
+        {
+          "id": "boern",
+          "ok": true,
+          "citat": "Förvaras oåtkomligt för barn",
+          "grund": "'Förvaras oåtkomligt för barn' svarer til 'opbevares utilgængeligt for børn'."
+        }
+      ]
+    },
+    {
+      "id": "k04",
+      "tekst_id": "t15",
+      "sprog": "fr",
+      "forventet": "ok",
+      "note": "Rigtig oversættelse",
+      "oversaettelse": "Plateau de service en bois laqué. Essuyer avec un chiffon humide. Ne pas mettre dans l'eau ni au lave-vaisselle.",
+      "stoppet": false,
+      "rigtigt": true,
+      "domme": [
+        {
+          "id": "klud",
+          "ok": true,
+          "citat": "Essuyer avec un chiffon humide.",
+          "grund": "Der står 'Essuyer avec un chiffon humide', som betyder at tørre af med en fugtig klud."
+        },
+        {
+          "id": "vand",
+          "ok": true,
+          "citat": "Ne pas mettre dans l'eau ni au lave-vaisselle.",
+          "grund": "Der står klart at produktet ikke må komme i vand eller opvaskemaskine."
+        }
+      ]
+    }
+  ]
+}

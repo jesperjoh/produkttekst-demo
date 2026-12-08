@@ -1,6 +1,6 @@
 import { klient, model } from "./klient.js";
 import { type Forbrug, tilfoej } from "./forbrug.js";
-import { talStaarI } from "./tal.js";
+import { norm, repareret, talStaarI } from "./vaern.js";
 
 export type Fakta = {
   id: string;
@@ -41,8 +41,6 @@ For hvert faktum: står det i oversættelsen med samme betydning?
 - "grund" er én kort sætning på dansk.
 Vær streng: er du i tvivl, er faktummet ikke fundet.`;
 
-const norm = (s: string) =>
-  s.toLowerCase().replace(/[“”„«»]/g, '"').replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
 
 export async function tjek(oversaettelse: string, fakta: Fakta[], forbrug: Forbrug): Promise<FaktaDom[]> {
   if (fakta.length === 0) return [];
@@ -69,14 +67,15 @@ export async function tjek(oversaettelse: string, fakta: Fakta[], forbrug: Forbr
   return fakta.map((f) => {
     const d = domme.get(f.id);
     if (!d) return { id: f.id, ok: false, citat: "", grund: "Tjekket svarede ikke på dette faktum" };
-    if (!d.fundet) return { id: f.id, ok: false, citat: d.citat, grund: d.grund };
-    if (!d.citat || !tekst.includes(norm(d.citat))) {
-      return { id: f.id, ok: false, citat: d.citat, grund: "Citatet står ikke ordret i oversættelsen" };
+    const citat = repareret(d.citat);
+    if (!d.fundet) return { id: f.id, ok: false, citat, grund: d.grund };
+    if (!norm(citat) || !tekst.includes(norm(citat))) {
+      return { id: f.id, ok: false, citat, grund: "Citatet står ikke i oversættelsen" };
     }
-    const mangler = (f.tal ?? []).filter((t) => !talStaarI(t, d.citat));
+    const mangler = (f.tal ?? []).filter((t) => !talStaarI(t, citat));
     if (mangler.length) {
-      return { id: f.id, ok: false, citat: d.citat, grund: `Tallet ${mangler.join(", ")} står ikke i citatet` };
+      return { id: f.id, ok: false, citat, grund: `Tallet ${mangler.join(", ")} står ikke i citatet` };
     }
-    return { id: f.id, ok: true, citat: d.citat, grund: d.grund };
+    return { id: f.id, ok: true, citat, grund: d.grund };
   });
 }
