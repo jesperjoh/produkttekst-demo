@@ -44,6 +44,48 @@ Priserne er Microsofts listepriser for global behandling: 0,40 USD pr. million t
 
 En lille React-side (`web/`): dansk tekst og fakta ind, fire oversættelser ud med et grønt eller rødt mærke pr. faktum, og citatet markeret i teksten. Tekster, der ikke holder, lander i en godkendelseskø med knapperne Godkend og Afvis. Kaldet til modellen sker på serveren (`src/behandl.ts`), så nøglen aldrig kommer i browseren; den lokale server og Azure Functions (`api/`) bruger den samme behandler. Køen gemmes i browseren, hvilket er nok til en demo; i drift hører den hjemme i en database. Sprogene køres efter hinanden, ligesom i testkørslerne, så et svar tager 10-25 sekunder.
 
+## Find varen
+
+Fanen "Find varen" er til en medarbejder, der står med en vare uden stregkode. Man tager et billede af varen eller beskriver den, og siden viser de tre nærmeste varer i kataloget og siger "sikker" eller "ikke sikker".
+
+Modellen bestemmer ikke, hvilken vare det er:
+
+1. gpt-4.1-mini beskriver varen i faste felter: type, materiale og farvegruppe fra lukkede lister, form, størrelse og detaljer (`src/find.ts`). Uden billede må den kun bruge det, teksten siger. Står der intet tal i teksten, sletter koden størrelsen, uanset hvad modellen har skrevet.
+2. Beskrivelsen laves til en vektor med text-embedding-3-small og sammenlignes med katalogets vektorer (`data/katalog-vektorer.json`, lavet med `npm run katalog`). Kataloget og beskrivelsen er skrevet i samme opbygning, så de sammenlignes på lige fod.
+3. Faste regler afgør "sikker": lighed over 0,55, materiale, farve og størrelse må ikke tale imod, og ligger nr. 1 og nr. 2 tæt, skal felterne skille dem ad. Ellers står der "ikke sikker" og hvorfor.
+
+Kataloget er 31 opdigtede varer (`data/katalog.json`) med bevidst forvekslelige naboer: to krus i hver sin farve, rund og firkantet kurv, kurv i søgræs og i papirsnor. Et kald koster cirka 0,0004 USD med tekst og 0,0007 USD med billede.
+
+Testsættet (`npm run test:find`, 22 søgninger skrevet som en medarbejder ville skrive dem, 4 af dem efter varer, der ikke findes), 9/12 2026:
+
+| | Første kørsel | Efter rettelser |
+|---|---|---|
+| Rigtig vare som nr. 1 | 14 af 18 | 16 af 18 |
+| Rigtig vare i top 3 | 17 af 18 | 18 af 18 |
+| Sikker og rigtig | 9 af 18 | 16 af 18 |
+| Falsk "sikker" | 1 | 0 |
+| Findes ikke, og siden sagde "ikke sikker" | 4 af 4 | 4 af 4 |
+
+**Tallene er for gode.** Rettelserne er lavet ud fra det samme testsæt, og jeg har selv skrevet både katalog og søgninger. Den største rettelse var, at modellen fandt på ting ved ren tekst: "kantet kurv af græs" fik et håndtag, og "lille" blev til 5 cm.
+
+**Fotos** (`npm run test:find -- data/find-fotos.json`): 10 billeder, lavet med AI ud fra beskrivelser, jeg skrev før kataloget var færdigt, som almindelige mobilfotos: en hånd i billedet, lagerlys, modlys. Én af dem, en rund dækkeserviet i søgræs, findes ikke i kataloget. Reglerne er ikke ændret efter fotoresultatet. Billederne ligger i 1024 px, ligesom siden sender dem.
+
+| | Kørsel 1 | Kørsel 2 |
+|---|---|---|
+| Rigtig vare som nr. 1 | 7 af 9 | 7 af 9 |
+| Rigtig vare i top 3 | 8 af 9 | 8 af 9 |
+| Sikker og rigtig | 5 af 9 | 6 af 9 |
+| Falsk "sikker" | 0 | 0 |
+| Findes ikke, og siden sagde "ikke sikker" | 1 af 1 | 1 af 1 |
+
+Hvad der gik galt:
+- Kurven i grå papirsnor blev beskrevet som søgræs. Materialet kan ikke ses sikkert på et foto; farven passede ikke, så den blev stoppet.
+- Koppen uden hank blev kaldt et krus, og så lå tre krus øverst. Den eneste, der ikke kom i top 3. Typen vejer tungt i vektoren.
+- Dækkeservietten var tæt på at blive et falsk "sikker": modellen skønnede den til 30 cm, og så passede grydeunderlaget på 20 cm inden for størrelsesreglen. Den blev kun stoppet, fordi to bud lå for tæt.
+- Brættet skiftede fra "ikke sikker" til "sikker" mellem to kørsler med samme billede. Grænsetilfælde vipper, også ved temperatur 0.
+
+Ingen falske "sikker" i 31 søgninger og fotos er lovende, men for få til at sige noget om drift. Næste skridt ville være rigtige fotos fra butikkerne og varer fra PIM i stedet for et opdigtet katalog.
+
 ## Rigtige produktdata
 
 `test:tekster` kan også køre andre tekster i samme format som testsættet: `npm run test:tekster -- data/andre-tekster.json`. Det er prøvet 8/12 2026 på fire rigtige produkter fra en dansk webshop, hvor fakta blev bygget af webshoppens strukturerede felter (mål, materialer, antal, pleje, sikkerhed) og ikke af en model, så det svarer til "fakta fra produktdata" i drift. Data og hentescript ligger ikke i repoet, fordi teksterne ikke er mine.
@@ -63,6 +105,8 @@ npm run test:vaern        # værnene, uden Azure
 npm run ping              # virker forbindelsen?
 npm run test:tjek         # fanger tjekket kendte fejl?
 npm run test:tekster      # hele vejen for 20 tekster
+npm run katalog           # vektorer til "Find varen" (når data/katalog.json ændres)
+npm run test:find         # "Find varen" på 22 søgninger
 
 npm run dev:api           # API på localhost:7071
 npm run dev:web           # siden på localhost:5173

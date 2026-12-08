@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import eksempler from "../../data/testsaet.json";
+import { Find } from "./Find";
 import { gemKoe, hentKoe } from "./koe";
 import {
   SPROGNAVN,
@@ -13,17 +14,44 @@ import {
 
 const tomFakta = (): FaktaInput => ({ type: "maal", da: "" });
 
+type Fane = "tekster" | "find";
+
 export function App() {
+  const [fane, setFane] = useState<Fane>(() => (location.hash === "#find" ? "find" : "tekster"));
+  const [kode, setKode] = useState(() => localStorage.getItem("produkttekst-kode") ?? "");
+  useEffect(() => localStorage.setItem("produkttekst-kode", kode), [kode]);
+  useEffect(() => history.replaceState(null, "", fane === "find" ? "#find" : "#"), [fane]);
+
+  return (
+    <main>
+      <header className="raekke top">
+        <nav className="faner">
+          <button className={fane === "tekster" ? "valgt" : ""} onClick={() => setFane("tekster")}>
+            Produkttekst med faktatjek
+          </button>
+          <button className={fane === "find" ? "valgt" : ""} onClick={() => setFane("find")}>
+            Find varen
+          </button>
+        </nav>
+        <label className="kode">
+          Adgangskode
+          <input type="password" value={kode} onChange={(e) => setKode(e.target.value)} />
+        </label>
+      </header>
+      {fane === "tekster" ? <Tekster kode={kode} /> : <Find kode={kode} />}
+    </main>
+  );
+}
+
+function Tekster({ kode }: { kode: string }) {
   const [tekst, setTekst] = useState("");
   const [fakta, setFakta] = useState<FaktaInput[]>([tomFakta()]);
-  const [kode, setKode] = useState(() => localStorage.getItem("produkttekst-kode") ?? "");
   const [svar, setSvar] = useState<Svar | null>(null);
   const [fejl, setFejl] = useState<string | null>(null);
   const [henter, setHenter] = useState(false);
   const [koe, setKoe] = useState<KoePost[]>(hentKoe);
 
   useEffect(() => gemKoe(koe), [koe]);
-  useEffect(() => localStorage.setItem("produkttekst-kode", kode), [kode]);
 
   function vaelgEksempel(id: string) {
     const e = eksempler.find((x) => x.id === id);
@@ -65,14 +93,11 @@ export function App() {
     setKoe((k) => k.map((p) => (p.id === id ? { ...p, afgoerelse } : p)));
 
   return (
-    <main>
-      <header>
-        <h1>Produkttekst med faktatjek</h1>
-        <p>
-          Skriv en dansk produkttekst og de fakta, der skal holde. Teksten oversættes til fire sprog, og hvert faktum
-          tjekkes i hver version. Mangler ét faktum ét sted, går teksten i køen til et menneske.
-        </p>
-      </header>
+    <>
+      <p className="intro">
+        Skriv en dansk produkttekst og de fakta, der skal holde. Teksten oversættes til fire sprog, og hvert faktum
+        tjekkes i hver version. Mangler ét faktum ét sted, går teksten i køen til et menneske.
+      </p>
 
       <section className="kort">
         <div className="raekke">
@@ -129,10 +154,7 @@ export function App() {
         </div>
 
         <div className="raekke handling">
-          <label className="kode">
-            Adgangskode
-            <input type="password" value={kode} onChange={(e) => setKode(e.target.value)} />
-          </label>
+          <span />
           <button onClick={koer} disabled={henter || !tekst.trim() || !fakta.some((f) => f.da.trim())}>
             {henter ? "Oversætter og tjekker …" : "Oversæt og tjek"}
           </button>
@@ -148,7 +170,7 @@ export function App() {
         Teksterne er lavet af AI ({svar?.model ?? "gpt-4.1-mini"} i Microsoft Foundry) og tjekket automatisk. Tjekket ser
         kun efter de fakta, du angiver: en oversættelse, der tilføjer noget forkert, bliver ikke fanget.
       </footer>
-    </main>
+    </>
   );
 }
 

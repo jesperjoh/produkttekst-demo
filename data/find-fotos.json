@@ -1,0 +1,12 @@
+[
+  { "id": "f01", "billede": "fotos/01.jpg", "forventet": "D-1001", "note": "Kurv i søgræs med hanke; nabo: firkantet kurv og kurv i papirsnor" },
+  { "id": "f02", "billede": "fotos/02.jpg", "forventet": "D-1003", "note": "Kurv i papirsnor uden hanke; nabo: kurv med bøjlehank" },
+  { "id": "f03", "billede": "fotos/03.jpg", "forventet": "D-1101", "note": "Grønt krus; nabo: blåt krus" },
+  { "id": "f04", "billede": "fotos/04.jpg", "forventet": "D-1103", "note": "Kop uden hank, sand; nabo: hvid porcelænskop" },
+  { "id": "f05", "billede": "fotos/05.jpg", "forventet": "D-1201", "note": "Røget brun vase med riller; nabo: klar og røget grå" },
+  { "id": "f06", "billede": "fotos/06.jpg", "forventet": "D-1301", "note": "Ternet viskestykke; nabo: ternet dækkeserviet" },
+  { "id": "f07", "billede": "fotos/07.jpg", "forventet": "D-1401", "note": "Mørkerøde kronelys; nabo: hvide kronelys og bloklys" },
+  { "id": "f08", "billede": "fotos/08.jpg", "forventet": "D-1501", "note": "Bræt med håndtag; nabo: skærebræt i bambus" },
+  { "id": "f09", "billede": "fotos/09.jpg", "forventet": "D-1601", "note": "Urtepotte med hvid patina, modlys; nabo: natur terrakotta" },
+  { "id": "f10", "billede": "fotos/10.jpg", "forventet": null, "note": "Dækkeserviet i søgræs findes ikke; grydeunderlag i søgræs ligner" }
+]

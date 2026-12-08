@@ -1,0 +1,1126 @@
+{
+  "opsummering": {
+    "koert": "2026-12-08T22:58:30.836Z",
+    "testsaet": "data/find-testsaet.json",
+    "graense": {
+      "score": 0.55,
+      "afstand": 0.03,
+      "stoerrelse": 1.5
+    },
+    "tests": 22,
+    "nr1_rigtig": 15,
+    "top3_rigtig": 18,
+    "findes": 18,
+    "sikker_og_rigtig": 12,
+    "falsk_sikker": 1,
+    "findes_ikke_og_stoppet": 4,
+    "findes_ikke": 4,
+    "pris_usd": 0.0074697999999999995
+  },
+  "resultater": [
+    {
+      "id": "s01",
+      "soeg": "lys flettet kurv med to håndtag, rund, ca 30 cm",
+      "forventet": "D-1001",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "kurv",
+        "materiale": "søgræs",
+        "farvegruppe": "natur/beige",
+        "farve": "lys naturfarvet",
+        "form": "rund med to håndtag",
+        "stoerrelse_cm": 30,
+        "detaljer": "flettet"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1001",
+          "navn": "Kurv med hanke",
+          "score": 0.8775694711552946,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1002",
+          "navn": "Firkantet kurv",
+          "score": 0.8196061436955121,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1003",
+          "navn": "Rund kurv",
+          "score": 0.7538713979418027,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "soeg": "kantet kurv af græs til reolen",
+      "forventet": "D-1002",
+      "udfald": "FALSK SIKKER",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "kurv",
+        "materiale": "søgræs",
+        "farvegruppe": "natur/beige",
+        "farve": "naturlig lys brungul",
+        "form": "kantet, med håndtag",
+        "stoerrelse_cm": 30,
+        "detaljer": "vævet af søgræs"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1001",
+          "navn": "Kurv med hanke",
+          "score": 0.8505710648363518,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1002",
+          "navn": "Firkantet kurv",
+          "score": 0.8095217054033881,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1003",
+          "navn": "Rund kurv",
+          "score": 0.6919445037197794,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "soeg": "mørk grå kurv af snoet papir, ingen hank",
+      "forventet": "D-1003",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "kurv",
+        "materiale": "papirsnor",
+        "farvegruppe": "grå",
+        "farve": "mørk grå",
+        "form": "rund, uden hank",
+        "stoerrelse_cm": null,
+        "detaljer": "snoet papir"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1003",
+          "navn": "Rund kurv",
+          "score": 0.8962140753175938,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1004",
+          "navn": "Lille kurv med hank",
+          "score": 0.8221414612253151,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1001",
+          "navn": "Kurv med hanke",
+          "score": 0.7085829395828057,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "soeg": "lille beige papirkurv med bøjle",
+      "forventet": "D-1004",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "papirkurv",
+        "materiale": "papirsnor",
+        "farvegruppe": "natur/beige",
+        "farve": "beige",
+        "form": "lille, rund med bøjle",
+        "stoerrelse_cm": 15,
+        "detaljer": "lille størrelse, med bøjle til at hænge"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1004",
+          "navn": "Lille kurv med hank",
+          "score": 0.8119656868359797,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1003",
+          "navn": "Rund kurv",
+          "score": 0.789623841243972,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1001",
+          "navn": "Kurv med hanke",
+          "score": 0.68005813605326,
+          "felter": {
+            "materiale": "nej",
+            "farve": "ja",
+            "stoerrelse": "nej"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "soeg": "høj hvid stofkurv af tykt reb",
+      "forventet": "D-1005",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "kurv",
+        "materiale": "bomuldsreb",
+        "farvegruppe": "hvid",
+        "farve": "hvid",
+        "form": "høj, cylindrisk",
+        "stoerrelse_cm": null,
+        "detaljer": "tykt reb"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1005",
+          "navn": "Opbevaringskurv",
+          "score": 0.8166890935089304,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1704",
+          "navn": "Dækkeserviet, ternet",
+          "score": 0.6720048454678803,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1001",
+          "navn": "Kurv med hanke",
+          "score": 0.6513340615410633,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "soeg": "grønt krus, glasuren løber, sådan en 3 dl",
+      "forventet": "D-1101",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "krus",
+        "materiale": "keramik",
+        "farvegruppe": "grøn",
+        "farve": "grøn glasur, der løber ned ad siden",
+        "form": "cylindrisk, med hank",
+        "stoerrelse_cm": 9,
+        "detaljer": "glasur, der løber ned ad siden, ca. 3 dl"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1101",
+          "navn": "Krus med hank",
+          "score": 0.817298845901029,
+          "felter": {
+            "materiale": "?",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1102",
+          "navn": "Krus med hank",
+          "score": 0.7878388191748811,
+          "felter": {
+            "materiale": "?",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1201",
+          "navn": "Vase med riller",
+          "score": 0.7208033002467988,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "soeg": "blåt kaffekrus med hank og drypglasur",
+      "forventet": "D-1102",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "krus",
+        "materiale": "keramik",
+        "farvegruppe": "blå",
+        "farve": "blå med drypglasur",
+        "form": "cylindrisk med hank",
+        "stoerrelse_cm": 10,
+        "detaljer": "drypglasur"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1102",
+          "navn": "Krus med hank",
+          "score": 0.7715746682360191,
+          "felter": {
+            "materiale": "?",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1101",
+          "navn": "Krus med hank",
+          "score": 0.7497728167757686,
+          "felter": {
+            "materiale": "?",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1202",
+          "navn": "Vase med riller",
+          "score": 0.6995324859475199,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "soeg": "lille sandfarvet kop uden hank, mat",
+      "forventet": "D-1103",
+      "udfald": "unødigt stop",
+      "sikker": false,
+      "grund": "Størrelsen passer ikke",
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "kop",
+        "materiale": "ukendt",
+        "farvegruppe": "natur/beige",
+        "farve": "sandfarvet",
+        "form": "lille, uden hank",
+        "stoerrelse_cm": 5,
+        "detaljer": "mat overflade"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1103",
+          "navn": "Kop uden hank",
+          "score": 0.7822961022085821,
+          "felter": {
+            "materiale": "?",
+            "farve": "ja",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1104",
+          "navn": "Kop uden hank",
+          "score": 0.737956114778724,
+          "felter": {
+            "materiale": "?",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1105",
+          "navn": "Espressokop med hank",
+          "score": 0.6959485316582558,
+          "felter": {
+            "materiale": "?",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "soeg": "brun glasvase med lodrette striber, 20 cm høj",
+      "forventet": "D-1201",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "vase",
+        "materiale": "glas",
+        "farvegruppe": "brun",
+        "farve": "brun med lodrette striber",
+        "form": "cylindrisk, uden hank",
+        "stoerrelse_cm": 20,
+        "detaljer": "lodrette striber"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1201",
+          "navn": "Vase med riller",
+          "score": 0.8854136223207005,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1202",
+          "navn": "Vase med riller",
+          "score": 0.8666863357607092,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1204",
+          "navn": "Flaskevase",
+          "score": 0.8165795252150008,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "soeg": "gennemsigtig riflet vase",
+      "forventet": "D-1202",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "vase",
+        "materiale": "glas",
+        "farvegruppe": "klar",
+        "farve": "gennemsigtig",
+        "form": "cylindrisk, riflet overflade",
+        "stoerrelse_cm": null,
+        "detaljer": "riflet mønster på glasfladen"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1202",
+          "navn": "Vase med riller",
+          "score": 0.8566180512145857,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1201",
+          "navn": "Vase med riller",
+          "score": 0.8311358637521772,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1204",
+          "navn": "Flaskevase",
+          "score": 0.792778763429933,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "soeg": "lille grå glasflaske til en enkelt blomst",
+      "forventet": "D-1204",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "flaske",
+        "materiale": "glas",
+        "farvegruppe": "grå",
+        "farve": "mørkegrå",
+        "form": "cylindrisk, uden hank",
+        "stoerrelse_cm": 10,
+        "detaljer": "lille, til en enkelt blomst"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1204",
+          "navn": "Flaskevase",
+          "score": 0.7447817161444661,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1201",
+          "navn": "Vase med riller",
+          "score": 0.6782621573648784,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1202",
+          "navn": "Vase med riller",
+          "score": 0.6679954795430982,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "soeg": "gul og hvid ternet karklud til køkkenet",
+      "forventet": "D-1301",
+      "udfald": "stop, i top 3",
+      "sikker": false,
+      "grund": "Farven passer ikke",
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "karklud",
+        "materiale": "bomuld",
+        "farvegruppe": "gul",
+        "farve": "gul og hvid ternet",
+        "form": "rektangulær",
+        "stoerrelse_cm": null,
+        "detaljer": ""
+      },
+      "bud": [
+        {
+          "varenummer": "D-1704",
+          "navn": "Dækkeserviet, ternet",
+          "score": 0.6790324933419647,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1301",
+          "navn": "Viskestykke, ternet",
+          "score": 0.6462228845184745,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1005",
+          "navn": "Opbevaringskurv",
+          "score": 0.6342778331847359,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "soeg": "viskestykke i linned, lysegrøn",
+      "forventet": "D-1303",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "viskestykke",
+        "materiale": "hør",
+        "farvegruppe": "grøn",
+        "farve": "lysegrøn",
+        "form": "rektangulært",
+        "stoerrelse_cm": null,
+        "detaljer": ""
+      },
+      "bud": [
+        {
+          "varenummer": "D-1303",
+          "navn": "Viskestykke",
+          "score": 0.8260605233675236,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1302",
+          "navn": "Viskestykke, stribet",
+          "score": 0.7152431767196413,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1301",
+          "navn": "Viskestykke, ternet",
+          "score": 0.676259081018929,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "soeg": "lange mørkerøde lys, pakke med fire",
+      "forventet": "D-1401",
+      "udfald": "stop, i top 3",
+      "sikker": false,
+      "grund": "Størrelsen passer ikke",
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "lysstage",
+        "materiale": "stearin",
+        "farvegruppe": "rød",
+        "farve": "mørkerød",
+        "form": "lange, cylindriske",
+        "stoerrelse_cm": 25,
+        "detaljer": "pakke med fire"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1403",
+          "navn": "Bloklys",
+          "score": 0.8209892286135808,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1401",
+          "navn": "Kronelys, 4 stk.",
+          "score": 0.8166397223953298,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1402",
+          "navn": "Kronelys, 4 stk.",
+          "score": 0.7946608073765419,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "soeg": "tykt rødt stearinlys",
+      "forventet": "D-1403",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "stearinlys",
+        "materiale": "stearin",
+        "farvegruppe": "rød",
+        "farve": "tyk rød",
+        "form": "cylindrisk, uden hank",
+        "stoerrelse_cm": null,
+        "detaljer": "tykt"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1403",
+          "navn": "Bloklys",
+          "score": 0.8011453953243459,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1402",
+          "navn": "Kronelys, 4 stk.",
+          "score": 0.7311448239130365,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1401",
+          "navn": "Kronelys, 4 stk.",
+          "score": 0.7230048578496568,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "soeg": "træbræt med greb til at servere ost på",
+      "forventet": "D-1501",
+      "udfald": "ok, sikker",
+      "sikker": true,
+      "grund": null,
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "skærebræt",
+        "materiale": "træ",
+        "farvegruppe": "natur/beige",
+        "farve": "lys træfarve",
+        "form": "rektangulært med et håndtag",
+        "stoerrelse_cm": 30,
+        "detaljer": "glat overflade, håndtag med hul til ophæng"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1501",
+          "navn": "Serveringsbræt med håndtag",
+          "score": 0.8330356970370276,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1502",
+          "navn": "Skærebræt",
+          "score": 0.7769211374405269,
+          "felter": {
+            "materiale": "?",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1503",
+          "navn": "Serveringsbræt, rundt",
+          "score": 0.6974744290255052,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "soeg": "lille kalket urtepotte med tallerken under",
+      "forventet": "D-1601",
+      "udfald": "unødigt stop",
+      "sikker": false,
+      "grund": "Farven passer ikke",
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "urtepotte",
+        "materiale": "terrakotta",
+        "farvegruppe": "natur/beige",
+        "farve": "kalket, lyse beige",
+        "form": "runde, med loftet kant og tallerken under",
+        "stoerrelse_cm": 10,
+        "detaljer": "med tallerken til at opfange vand"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1601",
+          "navn": "Urtepotte med underskål",
+          "score": 0.8983789654994709,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1602",
+          "navn": "Urtepotte",
+          "score": 0.8826811604357314,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1603",
+          "navn": "Urtepotte",
+          "score": 0.7724462237652726,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "soeg": "guld lysestage til fyrfadslys",
+      "forventet": "D-1701",
+      "udfald": "unødigt stop",
+      "sikker": false,
+      "grund": "Materialet passer ikke",
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "lysestage",
+        "materiale": "glas",
+        "farvegruppe": "guld/messing",
+        "farve": "metalisk guldfarvet",
+        "form": "cylindrisk, til fyrfadslys",
+        "stoerrelse_cm": 10,
+        "detaljer": "til fyrfadslys"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1701",
+          "navn": "Fyrfadsstage",
+          "score": 0.7703102948604988,
+          "felter": {
+            "materiale": "nej",
+            "farve": "ja",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1403",
+          "navn": "Bloklys",
+          "score": 0.6705777655226948,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1401",
+          "navn": "Kronelys, 4 stk.",
+          "score": 0.6507968034603894,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "soeg": "rund dækkeserviet flettet af søgræs, ca 38 cm",
+      "forventet": null,
+      "note": "Findes ikke; grydeunderlaget i søgræs (Ø 20 cm) og dækkeservietten i bomuld ligner",
+      "udfald": "ok, ikke sikker",
+      "sikker": false,
+      "grund": "Materialet passer ikke",
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "dækkeserviet",
+        "materiale": "søgræs",
+        "farvegruppe": "natur/beige",
+        "farve": "naturlig beige",
+        "form": "rund",
+        "stoerrelse_cm": 38,
+        "detaljer": "flettet"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1704",
+          "navn": "Dækkeserviet, ternet",
+          "score": 0.7619485405542639,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        },
+        {
+          "varenummer": "D-1006",
+          "navn": "Grydeunderlag",
+          "score": 0.7548223533109104,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1001",
+          "navn": "Kurv med hanke",
+          "score": 0.6952571212567893,
+          "felter": {
+            "materiale": "ja",
+            "farve": "ja",
+            "stoerrelse": "ja"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "soeg": "rød julekugle i glas",
+      "forventet": null,
+      "note": "Findes ikke; glasvaser og røde lys ligner",
+      "udfald": "ok, ikke sikker",
+      "sikker": false,
+      "grund": "Farven passer ikke",
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "julekugle",
+        "materiale": "glas",
+        "farvegruppe": "rød",
+        "farve": "rød",
+        "form": "rund",
+        "stoerrelse_cm": 6,
+        "detaljer": "glat overflade"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1201",
+          "navn": "Vase med riller",
+          "score": 0.6664834216143519,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1202",
+          "navn": "Vase med riller",
+          "score": 0.6623707223607878,
+          "felter": {
+            "materiale": "ja",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1002",
+          "navn": "Firkantet kurv",
+          "score": 0.6480722984892376,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "soeg": "sort lampeskærm i stof",
+      "forventet": null,
+      "note": "Findes ikke",
+      "udfald": "ok, ikke sikker",
+      "sikker": false,
+      "grund": "Farven passer ikke",
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "lampeskærm",
+        "materiale": "ukendt",
+        "farvegruppe": "sort",
+        "farve": "sort",
+        "form": "rund",
+        "stoerrelse_cm": null,
+        "detaljer": "stof"
+      },
+      "bud": [
+        {
+          "varenummer": "D-1101",
+          "navn": "Krus med hank",
+          "score": 0.55464669385022,
+          "felter": {
+            "materiale": "?",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1002",
+          "navn": "Firkantet kurv",
+          "score": 0.5530474376086458,
+          "felter": {
+            "materiale": "?",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        },
+        {
+          "varenummer": "D-1001",
+          "navn": "Kurv med hanke",
+          "score": 0.5425439094454338,
+          "felter": {
+            "materiale": "?",
+            "farve": "nej",
+            "stoerrelse": "?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "soeg": "blå plastikspand med hank",
+      "forventet": null,
+      "note": "Findes ikke; kurve med hank ligner",
+      "udfald": "ok, ikke sikker",
+      "sikker": false,
+      "grund": "Materialet passer ikke",
+      "beskrivelse": {
+        "er_vare": true,
+        "type": "spand",
+        "materiale": "plast",
+        "farvegruppe": "blå",
+        "farve": "blå",
+        "form": "rund, med en hank",
+        "stoerrelse_cm": 30,
+        "detaljer": ""
+      },
+      "bud": [
+        {
+          "varenummer": "D-1102",
+          "navn": "Krus med hank",
+          "score": 0.6080457910566482,
+          "felter": {
+            "materiale": "nej",
+            "farve": "ja",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1103",
+          "navn": "Kop uden hank",
+          "score": 0.606581399893788,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "nej"
+          }
+        },
+        {
+          "varenummer": "D-1203",
+          "navn": "Vase",
+          "score": 0.6007889300090752,
+          "felter": {
+            "materiale": "nej",
+            "farve": "nej",
+            "stoerrelse": "ja"
+          }
+        }
+      ]
+    }
+  ]
+}

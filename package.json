@@ -9,6 +9,8 @@
     "test:tekster": "tsx --env-file=.env src/koer-test.ts",
     "test:tjek": "tsx --env-file=.env src/koer-tjek-test.ts",
     "test:vaern": "tsx src/vaern.test.ts",
+    "test:find": "tsx --env-file=.env src/koer-find-test.ts",
+    "katalog": "tsx --env-file=.env scripts/byg-vektorer.ts",
     "dev:api": "tsx --env-file=.env scripts/dev-api.ts",
     "dev:web": "vite --config web/vite.config.ts",
     "build:web": "vite build --config web/vite.config.ts",

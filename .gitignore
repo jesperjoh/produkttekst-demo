@@ -3,3 +3,6 @@ node_modules/
 dist/
 api/dist/
 api/node_modules/
+
+# Fotos i fuld størrelse; repoet har kopier i 1024 px i data/fotos/
+data/fotos-original/

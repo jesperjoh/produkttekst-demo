@@ -17,3 +17,10 @@ export const klient = new OpenAI({
 });
 
 export const model = deployment;
+
+// Vektorer (embeddings) til "Find varen". Kun nødvendig der, så den kræves først, når den bruges.
+export function vektorModel(): string {
+  const d = process.env.AZURE_EMBEDDING_DEPLOYMENT;
+  if (!d) throw new Error("Mangler AZURE_EMBEDDING_DEPLOYMENT i .env (se .env.example)");
+  return d;
+}

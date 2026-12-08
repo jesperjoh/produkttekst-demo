@@ -34,3 +34,41 @@ export type KoePost = {
   svar: Svar;
   afgoerelse: "venter" | "godkendt" | "afvist";
 };
+
+// Find varen
+export type Maerke = "ja" | "nej" | "?";
+export type Vare = {
+  varenummer: string;
+  navn: string;
+  type: string;
+  materiale: string;
+  farvegruppe: string;
+  farve: string;
+  form: string;
+  maal: string;
+  stoerrelse_cm: number;
+  pris: number;
+  beskrivelse: string;
+};
+export type Beskrivelse = {
+  er_vare: boolean;
+  type: string;
+  materiale: string;
+  farvegruppe: string;
+  farve: string;
+  form: string;
+  stoerrelse_cm: number | null;
+  detaljer: string;
+};
+export type Bud = { vare: Vare; score: number; felter: { materiale: Maerke; farve: Maerke; stoerrelse: Maerke } };
+export type FindSvar = {
+  sikker: boolean;
+  grund: string | null;
+  beskrivelse: Beskrivelse;
+  soegetekst: string;
+  bud: Bud[];
+  sekunder: number;
+  tokens: { ind: number; ud: number; vektor: number };
+  pris_usd: number | null;
+  model: string | null;
+};
