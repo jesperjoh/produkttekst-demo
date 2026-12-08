@@ -5,7 +5,8 @@ import { oversaet, SPROG, type Sprog } from "./oversaet.js";
 import { tjek, type FaktaDom } from "./tjek.js";
 import { nytForbrug, pris } from "./forbrug.js";
 
-const tekster = laesJson<Tekst[]>("data/testsaet.json");
+// Andre tekster i samme format kan gives med: npm run test:tekster -- data/andre-tekster.json
+const tekster = laesJson<Tekst[]>(process.argv[2] ?? "data/testsaet.json");
 const forbrug = nytForbrug();
 const start = Date.now();
 const resultater = [];

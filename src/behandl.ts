@@ -38,17 +38,17 @@ export async function behandl(body: unknown) {
   const { tekst, fakta } = valider(body);
   const forbrug = nytForbrug();
   const t0 = Date.now();
-  const versioner: Version[] = await Promise.all(
-    (Object.keys(SPROG) as Sprog[]).map(async (sprog) => {
-      try {
-        const ud = await oversaet(tekst, sprog, forbrug);
-        return { sprog, tekst: ud, domme: await tjek(ud, fakta, forbrug), fejl: null };
-      } catch (e) {
-        // En fejl bliver aldrig til "klar".
-        return { sprog, tekst: "", domme: [], fejl: e instanceof Error ? e.message : String(e) };
-      }
-    }),
-  );
+  // Sprogene køres efter hinanden: parallelt ramte prøveabonnementets loft over kald pr. minut (429).
+  const versioner: Version[] = [];
+  for (const sprog of Object.keys(SPROG) as Sprog[]) {
+    try {
+      const ud = await oversaet(tekst, sprog, forbrug);
+      versioner.push({ sprog, tekst: ud, domme: await tjek(ud, fakta, forbrug), fejl: null });
+    } catch (e) {
+      // En fejl bliver aldrig til "klar".
+      versioner.push({ sprog, tekst: "", domme: [], fejl: e instanceof Error ? e.message : String(e) });
+    }
+  }
   const klar = versioner.every((v) => !v.fejl && v.domme.length === fakta.length && v.domme.every((d) => d.ok));
   return {
     status: klar ? ("klar" as const) : ("koe" as const),

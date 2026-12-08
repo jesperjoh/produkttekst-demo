@@ -42,7 +42,13 @@ Priserne er Microsofts listepriser for global behandling: 0,40 USD pr. million t
 
 ## Siden
 
-En lille React-side (`web/`): dansk tekst og fakta ind, fire oversættelser ud med et grønt eller rødt mærke pr. faktum, og citatet markeret i teksten. Tekster, der ikke holder, lander i en godkendelseskø med knapperne Godkend og Afvis. Kaldet til modellen sker på serveren (`src/behandl.ts`), så nøglen aldrig kommer i browseren; den lokale server og Azure Functions (`api/`) bruger den samme behandler. Køen gemmes i browseren, hvilket er nok til en demo; i drift hører den hjemme i en database.
+En lille React-side (`web/`): dansk tekst og fakta ind, fire oversættelser ud med et grønt eller rødt mærke pr. faktum, og citatet markeret i teksten. Tekster, der ikke holder, lander i en godkendelseskø med knapperne Godkend og Afvis. Kaldet til modellen sker på serveren (`src/behandl.ts`), så nøglen aldrig kommer i browseren; den lokale server og Azure Functions (`api/`) bruger den samme behandler. Køen gemmes i browseren, hvilket er nok til en demo; i drift hører den hjemme i en database. Sprogene køres efter hinanden, ligesom i testkørslerne, så et svar tager 10-25 sekunder.
+
+## Rigtige produktdata
+
+`test:tekster` kan også køre andre tekster i samme format som testsættet: `npm run test:tekster -- data/andre-tekster.json`. Det er prøvet 8/12 2026 på fire rigtige produkter fra en dansk webshop, hvor fakta blev bygget af webshoppens strukturerede felter (mål, materialer, antal, pleje, sikkerhed) og ikke af en model, så det svarer til "fakta fra produktdata" i drift. Data og hentescript ligger ikke i repoet, fordi teksterne ikke er mine.
+
+Første kørsel gav 1 af 4 klar, og alle stop var falske: fakta stod i lister ("Mål: bredde 2,2 cm, højde 35 cm"), tjekket forkortede citatet med "...", og citat-værnet afviste det. Med ét mål pr. linje og materialerne som ét faktum gav anden kørsel 3 af 4, uden at prompten var ændret. Den sidste gik i køen, fordi tjekket ikke svarede på ét faktum.
 
 ## Claude Code og Azure MCP
 
