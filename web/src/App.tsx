@@ -21,6 +21,11 @@ export function App() {
   const [kode, setKode] = useState(() => localStorage.getItem("produkttekst-kode") ?? "");
   useEffect(() => localStorage.setItem("produkttekst-kode", kode), [kode]);
   useEffect(() => history.replaceState(null, "", fane === "find" ? "#find" : "#"), [fane]);
+  useEffect(() => {
+    const skift = () => setFane(location.hash === "#find" ? "find" : "tekster");
+    window.addEventListener("hashchange", skift);
+    return () => window.removeEventListener("hashchange", skift);
+  }, []);
 
   return (
     <main>

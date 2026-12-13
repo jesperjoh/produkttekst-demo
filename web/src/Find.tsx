@@ -1,5 +1,10 @@
 // Find varen: et foto eller en kort beskrivelse ind, de tre nærmeste varer ud, og et klart "sikker" eller "ikke sikker".
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import kurv from "../../data/fotos/01.jpg";
+import papirkurv from "../../data/fotos/02.jpg";
+import krus from "../../data/fotos/03.jpg";
+import lys from "../../data/fotos/07.jpg";
+import serviet from "../../data/fotos/10.jpg";
 import type { Bud, FindSvar, Maerke } from "./typer";
 
 const EKSEMPLER = [
@@ -8,8 +13,17 @@ const EKSEMPLER = [
   "rund dækkeserviet flettet af søgræs, ca 38 cm",
 ];
 
+// Fotos fra testsættet (data/fotos), så man kan prøve siden uden selv at have et billede.
+const EKSEMPELFOTOS = [
+  { url: kurv, navn: "Kurv i søgræs" },
+  { url: krus, navn: "Grønt krus" },
+  { url: lys, navn: "Kronelys" },
+  { url: papirkurv, navn: "Grå kurv (svær)" },
+  { url: serviet, navn: "Dækkeserviet (findes ikke)" },
+];
+
 // Billedet gøres mindre i browseren: hurtigere upload, færre tokens, og modellen ser ikke mere ved 4000 px.
-async function formindsk(fil: File, maks = 1024): Promise<string> {
+async function formindsk(fil: Blob, maks = 1024): Promise<string> {
   const bmp = await createImageBitmap(fil);
   const f = Math.min(1, maks / Math.max(bmp.width, bmp.height));
   const c = document.createElement("canvas");
@@ -20,14 +34,18 @@ async function formindsk(fil: File, maks = 1024): Promise<string> {
   return c.toDataURL("image/jpeg", 0.85);
 }
 
+const billedeI = (filer: FileList | null | undefined) =>
+  Array.from(filer ?? []).find((f) => f.type.startsWith("image/"));
+
 export function Find({ kode }: { kode: string }) {
   const [billede, setBillede] = useState<string | null>(null);
   const [tekst, setTekst] = useState("");
   const [svar, setSvar] = useState<FindSvar | null>(null);
   const [fejl, setFejl] = useState<string | null>(null);
   const [henter, setHenter] = useState(false);
+  const [traekker, setTraekker] = useState(false);
 
-  async function vaelgFil(fil: File | undefined) {
+  async function vaelgFil(fil: Blob | undefined) {
     setSvar(null);
     setFejl(null);
     if (!fil) return;
@@ -38,15 +56,28 @@ export function Find({ kode }: { kode: string }) {
     }
   }
 
-  async function soeg() {
+  // Ctrl+V med et billede (fx et skærmklip) virker overalt på fanen, undtagen når man skriver i et felt.
+  useEffect(() => {
+    const indsaet = (e: ClipboardEvent) => {
+      const fil = billedeI(e.clipboardData?.files);
+      if (!fil) return;
+      e.preventDefault();
+      vaelgFil(fil);
+    };
+    window.addEventListener("paste", indsaet);
+    return () => window.removeEventListener("paste", indsaet);
+  }, []);
+
+  async function soeg(input: { billede?: string | null; tekst?: string } = { billede, tekst }) {
     setHenter(true);
     setFejl(null);
     setSvar(null);
     try {
+      const t = input.tekst?.trim();
       const res = await fetch("/api/find", {
         method: "POST",
         headers: { "content-type": "application/json", "x-demo-kode": kode },
-        body: JSON.stringify({ ...(tekst.trim() ? { tekst } : {}), ...(billede ? { billede } : {}) }),
+        body: JSON.stringify({ ...(t ? { tekst: t } : {}), ...(input.billede ? { billede: input.billede } : {}) }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.fejl ?? `Fejl ${res.status}`);
@@ -58,6 +89,20 @@ export function Find({ kode }: { kode: string }) {
     }
   }
 
+  // Et klik på et eksempelfoto vælger det og søger med det samme.
+  async function proevFoto(url: string) {
+    setFejl(null);
+    setSvar(null);
+    try {
+      const b = await formindsk(await (await fetch(url)).blob());
+      setBillede(b);
+      setTekst("");
+      await soeg({ billede: b });
+    } catch {
+      setFejl("Eksempelbilledet kunne ikke hentes.");
+    }
+  }
+
   return (
     <>
       <p className="intro">
@@ -66,7 +111,28 @@ export function Find({ kode }: { kode: string }) {
         sikkert, siger siden det i stedet for at gætte.
       </p>
 
-      <section className="kort">
+      <section
+        className={`kort ${traekker ? "traekker" : ""}`}
+        onDragOver={(e) => (e.preventDefault(), setTraekker(true))}
+        onDragLeave={() => setTraekker(false)}
+        onDrop={(e) => {
+          e.preventDefault();
+          setTraekker(false);
+          vaelgFil(billedeI(e.dataTransfer.files));
+        }}
+      >
+        <div className="eksempelfotos">
+          <span className="etiket">Prøv et foto fra testsættet</span>
+          <div className="fotoraekke">
+            {EKSEMPELFOTOS.map((f) => (
+              <button key={f.navn} className="fotoknap" onClick={() => proevFoto(f.url)} disabled={henter} title={f.navn}>
+                <img src={f.url} alt={f.navn} loading="lazy" />
+                <span>{f.navn}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+
         <div className="find-input">
           <div className="foto">
             {billede ? (
@@ -79,6 +145,7 @@ export function Find({ kode }: { kode: string }) {
             ) : (
               <label className="vaelg-foto">
                 <span>Tag eller vælg et billede</span>
+                <small>eller træk det hertil, eller indsæt med Ctrl+V</small>
                 <input type="file" accept="image/*" capture="environment" onChange={(e) => vaelgFil(e.target.files?.[0])} />
               </label>
             )}
@@ -97,7 +164,7 @@ export function Find({ kode }: { kode: string }) {
             </div>
             <div className="raekke handling">
               <span />
-              <button onClick={soeg} disabled={henter || (!billede && !tekst.trim())}>
+              <button onClick={() => soeg()} disabled={henter || (!billede && !tekst.trim())}>
                 {henter ? "Leder …" : "Find varen"}
               </button>
             </div>
